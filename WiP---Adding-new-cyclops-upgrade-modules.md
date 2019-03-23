@@ -37,3 +37,9 @@ UpgradeManager.RegisterReusableHandlerCreator(() =>
     };
 });
 ```
+
+If your upgrade handler can be defined fully from a static context (such as a patch method), this you should use `UpgradeManager.RegisterReusableHandlerCreator`.
+
+If instead your upgrade handler needs access to specific object instances that are not available in the parameters provided by the delegates, then use `UpgradeManager.RegisterOneTimeUseHandlerCreator` instead.
+
+You can attach an event handler to the event `UpgradeManager.UpgradeManagerInitializing`, which will be invoked whenever a new `UpgradeManager` is being initialized, and use this event to send requests into `UpgradeManager.RegisterOneTimeUseHandlerCreator`.
