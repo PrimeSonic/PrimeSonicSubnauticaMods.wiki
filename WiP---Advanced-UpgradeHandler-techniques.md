@@ -1,0 +1,35 @@
+The `UpgradeHandler` class exposes the following public members for you to make use of.
+
+---
+
+### Useful members for upgrades that stack.
+If your upgrade module allows multiple copies that stack, you can set MaxCount to limit how many copies are allowed.  
+This defaults to 99 as a means of being "unlimited" since at some point, you wouldn't have any more room for upgrade consoles.
+```CSharp
+public int MaxCount { get; set; } = 99;
+```
+Paired with MaxCount, the Count property will return how many copies of this upgrade module were found across all upgrade consoles.  
+Count will never exceed MaxCount, so you can use it directly in your calculations.
+```CSharp
+public int Count { get; }
+```
+And to go along with upgrade modules that can be limited to a relatively low number,  
+you can register a parameterless method that returns void onto the OnFirstTimeMaxCountReached event.  
+This method will only be invoked the first time the upper limit is reached.  
+It won't be invoked again if additional copies are added that exceed MaxCount.
+```CSharp
+public Action OnFirstTimeMaxCountReached;
+```
+---
+### Prevent upgrades from being added or removed
+```CSharp
+public delegate bool UpgradeAllowedEvent(SubRoot cyclops, Pickupable item, bool verbose);
+
+public UpgradeAllowedEvent IsAllowedToAdd;
+public UpgradeAllowedEvent IsAllowedToRemove;
+```
+All `Equipment` instances in Subnautica can have an event registered to allow or disallow items to be added or removed.  
+These events will be used for those checks, as well as providing a reference to the Cyclops where the event is taking place.  
+The MoreCyclopsUpgrade framework will guarantee that these methods are only invoked on your `UpgradeHandler` if the item being checked is of the type it is handling.  
+Return `true` from this to allow the item to be added or removed; Return `false` to disallow.  
+If you do not register anything on these methods, standard behavior will be used, with basic checks in place to only allow valid Cyclops upgrades that are registered as `EquipmentType.CyclopsModule`.
