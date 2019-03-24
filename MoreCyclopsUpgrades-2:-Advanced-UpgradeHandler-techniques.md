@@ -1,6 +1,8 @@
 Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/pull/53), **MoreCyclopsUpgrades** now allows other mods to integrate their own cyclops upgrade modules and have them be fully compatible with the Auxiliary Upgrade Console.
 
-The `UpgradeHandler` class exposes the following public members for you to make use of.
+# Advanced Usages of the `UpgradeHandler` class
+
+In addition to everything explained in part 2, the `UpgradeHandler` class exposes these other public members for you to make use of.
 
 ---
 
