@@ -1,3 +1,7 @@
+The following are examples straight from the source code of `MoreCyclopsUpgrades` that show how all the simple upgrade modules are registered using the same external system that is available to other mods.
+
+---
+
 From the `UpgradeManager` class.
 ```CSharp
 
