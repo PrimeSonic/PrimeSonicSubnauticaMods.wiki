@@ -12,15 +12,15 @@ This defaults to 99 as a means of being "unlimited" since at some point, you wou
 ```CSharp
 public int MaxCount { get; set; } = 99;
 ```
-Paired with MaxCount, the Count property will return how many copies of this upgrade module were found across all upgrade consoles.  
-Count will never exceed MaxCount, so you can use it directly in your calculations.
+Paired with `MaxCount`, the `Count` property will return how many copies of this upgrade module were found across all upgrade consoles.  
+The value returned by `Count` will _never_ exceed the value of `MaxCount`, so you can use it directly in your calculations.
 ```CSharp
 public int Count { get; }
 ```
 And to go along with upgrade modules that can be limited to a relatively low number,  
-you can register a parameterless method that returns void onto the OnFirstTimeMaxCountReached event.  
-This method will only be invoked the first time the upper limit is reached.  
-It won't be invoked again if additional copies are added that exceed MaxCount.
+you can register a onto the `OnFirstTimeMaxCountReached` event. This method must contain no parameters and return void.  
+This method will only be invoked the first time the value of `MaxCount` is reached.  
+It won't be invoked again if additional copies are added that exceed the value of `MaxCount`.
 ```CSharp
 public Action OnFirstTimeMaxCountReached;
 ```
