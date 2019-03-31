@@ -7,7 +7,7 @@ In addition to everything explained in part 2, the `UpgradeHandler` class expose
 ---
 
 ### Useful members for upgrades that stack.
-If your upgrade module allows multiple copies that stack, you can set MaxCount to limit how many copies are allowed.  
+If your upgrade module allows multiple copies that stack, you can set the value of the `MaxCount` property to limit how many copies are allowed.  
 This defaults to 99 as a means of being "unlimited" since at some point, you wouldn't have any more room for upgrade consoles.
 ```CSharp
 public int MaxCount { get; set; } = 99;
