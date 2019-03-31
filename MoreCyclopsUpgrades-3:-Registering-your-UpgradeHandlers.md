@@ -63,16 +63,10 @@ private void SetupPowerManagerUpgrades()
 
     RegisterOneTimeUseHandlerCreator(() =>
     {
-        var efficiencyUpgrades = new TieredUpgradesHandlerCollection<int>(0)
-        {
-            LoggingName = "Engine Upgrades Collection"
-        };
+        var efficiencyUpgrades = new TieredUpgradesHandlerCollection<int>(0);
         TieredUpgradeHandler<int> engine1 = efficiencyUpgrades.CreateTier(TechType.PowerUpgradeModule, 1);
-        engine1.LoggingName = "Engine Upgrade Mk1";
         TieredUpgradeHandler<int> engine2 = efficiencyUpgrades.CreateTier(CyclopsModule.PowerUpgradeMk2ID, 2);
-        engine2.LoggingName = "Engine Upgrade Mk2";
         TieredUpgradeHandler<int> engine3 = efficiencyUpgrades.CreateTier(CyclopsModule.PowerUpgradeMk3ID, 3);
-        engine3.LoggingName = "Engine Upgrade Mk3";
 
         powerManager.EngineEfficientyUpgrades = efficiencyUpgrades; // The PowerManager needs this reference
         return efficiencyUpgrades;
