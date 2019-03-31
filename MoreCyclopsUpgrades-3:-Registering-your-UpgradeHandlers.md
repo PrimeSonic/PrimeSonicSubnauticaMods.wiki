@@ -79,7 +79,8 @@ To make it easy to know when a new `UpgradeManager` is being initialized so that
 
 You can attach an event handler to the static field `UpgradeManager.UpgradeManagerInitializing` and use this event to send requests into `UpgradeManager.RegisterOneTimeUseHandlerCreator`.
 ```CSharp
-UpgradeManager.UpgradeManagerInitializing += RegisterMyUpgradeHandler;
+// When a new UpgradeManager is initialized, we can register all the one time use UpgradeHandler creation methods.
+UpgradeManager.UpgradeManagerInitializing += SetupPowerManagerUpgrades;
 ```
 
 
