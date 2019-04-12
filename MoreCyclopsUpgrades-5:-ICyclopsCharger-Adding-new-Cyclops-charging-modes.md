@@ -3,7 +3,7 @@ Originally introduced in the [3.1 Update](https://github.com/PrimeSonic/PrimeSon
 ***
 
 # How to Setup your Cyclops Charger
-Due to the nature of the Cyclops recharge cycle, you will need to create your own class that implements the `ICyclopsCharger` interface.  
+Due to the nature of the Cyclops recharge cycle, you will need to create your own class that implements the [`ICyclopsCharger`](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/CyclopsUpgrades/CyclopsCharging/ICyclopsCharger.cs) interface.  
 
 This interface requires 5 which you can categorize into two groups:
 ```CSharp
@@ -73,4 +73,16 @@ The `GetIndicatorTextColor` method will provide the color for the text. If you d
 ```CSharp
 public delegate ICyclopsCharger ChargerCreator(SubRoot cyclops);
 ```
+This will be the _only_ time you will get a reference to the Cyclops.  
+So it is recommended your class keep a reference to the cyclops in case it is necessary to determine how much power to produce.
+
+Similar to the `UpgradeManager`, the *MoreCyclopsUpgrades* `PowerManager` class exposes some public methods and an event to use for registering new cyclops chargers.
+```CSharp
+public static Action CyclopsChargersInitializing;
+
+public static void RegisterOneTimeUseChargerCreator(ChargerCreator createEvent);
+public static void RegisterReusableChargerCreator(ChargerCreator createEvent);
+```
+
+
 *WiP*
