@@ -76,13 +76,15 @@ public delegate ICyclopsCharger ChargerCreator(SubRoot cyclops);
 This will be the _only_ time you will get a reference to the Cyclops.  
 So it is recommended your class keep a reference to the cyclops in case it is necessary to determine how much power to produce.
 
-Similar to the `UpgradeManager`, the *MoreCyclopsUpgrades* `PowerManager` class exposes some public methods and an event to use for registering new cyclops chargers.
+Similar to the `UpgradeManager`, the *MoreCyclopsUpgrades* `PowerManager` class exposes some public methods and an event to use for registering new cyclops chargers.  
 ```CSharp
 public static Action CyclopsChargersInitializing;
 
 public static void RegisterOneTimeUseChargerCreator(ChargerCreator createEvent);
 public static void RegisterReusableChargerCreator(ChargerCreator createEvent);
 ```
+> Methods registered with `RegisterReusableHandlerCreator` will be invoked for each Cyclops.
+> Methods registered with `RegisterOneTimeUseChargerCreator` will be cleared after being used.
 
+You should review the documentation for [Registering your UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MoreCyclopsUpgrades-3:-Registering-your-UpgradeHandlers) as this functions exactly the same.
 
-*WiP*
