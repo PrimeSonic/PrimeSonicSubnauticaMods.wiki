@@ -82,6 +82,7 @@ You can attach an event handler to the static field `UpgradeManager.UpgradeManag
 // When a new UpgradeManager is initialized, we can register all the one time use UpgradeHandler creation methods.
 UpgradeManager.UpgradeManagerInitializing += SetupPowerManagerUpgrades;
 ```
+Remember to de-register your method from the event if you don't want that same one being invoked again when there is another Cyclops added to the game space.
 
 
 
