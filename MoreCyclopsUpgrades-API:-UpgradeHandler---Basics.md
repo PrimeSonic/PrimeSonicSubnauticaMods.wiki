@@ -1,0 +1,41 @@
+# Introducing the UpgradeHandler class
+The `UpgradeHandler` defines everything that could need to be done when Cyclops upgrades are updated.
+
+There are several public `event` fields where you can register what actions to take during upgrade handling.  
+These here are the most basic ones you will want to be aware of as they correspond to the upgrade cycle explained above.
+
+1. `OnClearUpgrades`
+  - This event is invoked when upgrades are cleared right before being re-counted.
+  - This happens every time upgrades are changed and only once per each type of upgrade.
+  - The `Count` property is reset to `0` after this event is complete.
+2. `OnUpgradeCounted` and `OnUpgradeCountedDetailed`
+  - These events are invoked when an matching upgrade module is found and counted.
+  - This will happen for _each_ copy found in the cyclops upgrade consoles.
+  - The `Count` property is increased before this event starts.
+3. `OnFinishedUpgrades`
+ - This event is invoked after all upgrade modules have been found and counted.
+ - This event is always invoked, no matter how many copies were found or not.
+   - This is so if your upgrade handler needs to account for the case where the upgrade isn't present, such as with depth modules and tiered engine efficiency upgrades, that can be here if you choose.
+   - It is up to you to check the `Count` or `HasUpgrade` properties and respond accordingly.
+
+---
+
+## Simple Upgrade Handlers Examples
+Using the above events, here's two different ways you could create an `UpgradeHandler` for a simple upgrade that is either on or off.
+
+Using the `OnClearUpgrades` and `OnUpgradeCounted` events.  
+```CSharp
+var csm = new UpgradeHandler(TechType.CyclopsShieldModule, cyclops)
+{
+    OnClearUpgrades = () => { cyclops.shieldUpgrade = false; },
+    OnUpgradeCounted = () => { cyclops.shieldUpgrade = true; }
+};
+```
+Using just the `OnFinishedUpgrades` event.
+```CSharp
+var csm = new UpgradeHandler(TechType.CyclopsShieldModule, cyclops);
+csm.OnFinishedUpgrades = () =>
+{
+    cyclops.shieldUpgrade = csm.HasUpgrade;
+};
+```
