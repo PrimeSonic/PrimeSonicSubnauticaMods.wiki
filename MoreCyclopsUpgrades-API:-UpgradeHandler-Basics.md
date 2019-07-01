@@ -25,6 +25,10 @@ These here are the most basic ones you will want to be aware of as they correspo
 ---
 
 ## Simple Upgrade Handlers Examples
+```CSharp
+// Make sure you include this in your using statements to gain access to the UpgradeHandler class
+using MoreCyclopsUpgrades.API.Upgrades;
+```
 Using the above events, here's two different ways you could create an `UpgradeHandler` for a simple upgrade that is either on or off.
 
 Using the `OnClearUpgrades` and `OnUpgradeCounted` events.  
