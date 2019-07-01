@@ -6,7 +6,7 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 MoreCyclopsUpgrades offers an easy to use, single point of entry for all the services it provides to other mods.  
 You will find everything starts in the class `MCUServices`.
 ```CSharp
-// Make use you include this in your using statements
+// Make use you include this in your using statements to gain access to the MCUServices class.
 using MoreCyclopsUpgrades.API;
 ```
 **At this time, `MCUServices` branches off into 3 service collections.**
