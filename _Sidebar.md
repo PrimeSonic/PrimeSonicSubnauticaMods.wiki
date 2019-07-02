@@ -1,7 +1,10 @@
 ### MoreCyclopsUpgrades
 - [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
-- **Adding Cyclops Upgrades**
+- **Cyclops Upgrades**
   - [Understanding The Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)
-  - [UpgradeHandler Basics](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)
-  - [UpgradeHandler Advanced Variants](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Advanced-Variants)
-  - [Registering Upgrade Handlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
+  - Creating an UpgradeHandler  
+    - [UpgradeHandler Basics](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)
+    - [UpgradeHandler for Groups](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)
+  - UpgradeHandler MCUServices
+    - [Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
+    - Finding UpgradeHandlers (TBD)
