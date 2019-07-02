@@ -3,8 +3,15 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 ---
 
 # Introducing the UpgradeHandler class
-The `UpgradeHandler` defines everything that could need to be done when Cyclops upgrades are updated.
+The `UpgradeHandler` is a class that MoreCyclopsUpgrades uses to take action whenever matching upgrade module is found.  
+Cyclops upgrade modules, like every other item in the Subnautica code base, is identified by its `TechType` value.  
 
+Whenever MoreCyclopsUpgrades is checking the `TechType` values of all upgrade modules equipped in the Cyclops,  
+it will look for an `UpgradeHandler` that manages that `TechType`.
+
+Over the course of the [Cyclops upgrade cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle), MoreCyclopsUpgrades will call each `UpgradeHandler` to act.
+
+## What you need to provide
 There are several public `event` fields where you can register what actions to take during upgrade handling.  
 These here are the most basic ones you will want to be aware of as they correspond to the upgrade cycle explained above.
 
@@ -16,6 +23,7 @@ These here are the most basic ones you will want to be aware of as they correspo
   - These events are invoked when an matching upgrade module is found and counted.
   - This will happen for _each_ copy found in the cyclops upgrade consoles.
   - The `Count` property is increased before this event starts.
+  - The "Detailed" variation is here in case you need a reference to the actual `InventoryItem` and where it is located. 
 3. `OnFinishedUpgrades`
  - This event is invoked after all upgrade modules have been found and counted.
  - This event is always invoked, no matter how many copies were found or not.
@@ -24,7 +32,7 @@ These here are the most basic ones you will want to be aware of as they correspo
 
 ---
 
-## Simple Upgrade Handlers Examples
+## Examples of Simple `UpgradeHandler`s
 ```CSharp
 // Make sure you include this in your using statements to gain access to the UpgradeHandler class
 using MoreCyclopsUpgrades.API.Upgrades;
@@ -58,7 +66,7 @@ internal class CyclopsShieldUpgradeHandler : UpgradeHandler
     
     private void HandleShield()
     {
-        base.Cyclops.shieldUpgrade = this.HasUpgrade;
+        base.Cyclops.shieldUpgrade = base.HasUpgrade;
     }
 }
 ```
