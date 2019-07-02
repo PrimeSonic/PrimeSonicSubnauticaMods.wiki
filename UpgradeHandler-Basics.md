@@ -47,3 +47,18 @@ csm.OnFinishedUpgrades = () =>
     cyclops.shieldUpgrade = csm.HasUpgrade;
 };
 ```
+Making your own UpgradeHandler class
+```CSharp
+internal class CyclopsShieldUpgradeHandler : UpgradeHandler
+{
+    internal CyclopsShieldUpgradeHandler(SubRoot cyclops) : base(TechType.CyclopsShieldModule, cyclops)
+    {
+        base.OnFinishedUpgrades = HandleShield;
+    }
+    
+    private void HandleShield()
+    {
+        base.Cyclops.shieldUpgrade = this.HasUpgrade;
+    }
+}
+```
