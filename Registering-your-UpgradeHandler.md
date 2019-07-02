@@ -17,5 +17,31 @@ This is known as an [Abstract Factory Pattern](https://sourcemaking.com/design_p
 
 Everything starts with a call into `MCUServices.Register.CyclopsUpgradeHandler`.  
 MoreCyclopsUpgrades offers a few different ways you can do this, so you can choose whichever style you find most comfortable.
+The only rule is that this call **must** happen within Patch time.  
+Once a Cyclops has been loaded into the game, it's too late.
+
+### Example 1 - Create a method that returns your UpgradeHandler
+```CSharp
+public static class QPatch
+{
+    private static TechType myCyclopsUpgrade;
+    public static void Patch()
+    {
+        // Your patching code
+        ....
+        MCUServices.Register.CyclopsUpgradeHandler(CreateMyUpgradeHandler);
+    }
+
+    private static CreateMyUpgradeHandler(SubRoot cyclops)
+    {
+        return new UpgradeHandler(myCyclopsUpgrade, cyclops)
+        {
+            // You could set up your UpgradeHandler right here
+            ....
+        };
+    }
+}
+```
+
 
 WiP
