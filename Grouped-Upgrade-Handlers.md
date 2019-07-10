@@ -52,4 +52,4 @@ However, this is example how the modded Cyclops Solar and Thermal Chargers work.
 > The `StackingGroupHandler` and its individual `StackingUpgradeHandler` instances behave very similarly to how the `TieredGroupHandler` works.  
  The `StackingGroupHandler` exposes the method `int TierCount(TechType tier)`, allowing you to track how many copies of each upgrade module were found.
 
-This one is a bit odd, so reach out on Discord or Nexus if you think you will need it and have questions.
+This one is a bit odd, so reach out on [Discord](https://discord.gg/UpWuWwq) if you think you will need it and have questions.
