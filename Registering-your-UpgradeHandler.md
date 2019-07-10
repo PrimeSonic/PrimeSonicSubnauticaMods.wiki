@@ -125,7 +125,8 @@ internal class MyUpgradeHandlerMaker : IUpgradeHandlerCreator
 internal class MyUpgradeHandler : UpgradeHandler
 {
     // You could also create your UpgradeHandler as a new class
-    internal MyUpgradeHandler(SubRoot cyclops) base(QPatch.myCyclopsUpgrade, cyclop)
+    internal MyUpgradeHandler(SubRoot cyclops) 
+         : base(QPatch.myCyclopsUpgrade, cyclop)
     {
     }
     ....
@@ -138,3 +139,5 @@ There are many different ways to set up your `UpgradeHandler`,
 but registering it with `MCUServices` boils down to either passing in a method that confirms to the `CreateUpgradeHandler` delegate -or- a class that implements `IUpgradeHandlerCreator` interface.
 
 Either way, what you are doing is providing the API with a way to create your UpgradeHandler when the Cyclops is being set up.
+
+Now that all of the original upgrade modules previously added directly by MoreCyclopsUpgrades have been split off into their own optional mods, you will find no shortage of examples to follow.
