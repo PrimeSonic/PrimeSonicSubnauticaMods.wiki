@@ -29,7 +29,7 @@ However, you can still implement a simple Lazy Loading Pattern yourself like thi
 ```CSharp
 internal class MyComponent
 {
-    // Let's assume you already have a reference to the Cyclops sub an the upgrade
+    // Let's assume you already have a reference to the Cyclops sub and the upgrade TechType
     private SubRoot cyclops;
     private TechType myUpgradeTechType;
 
