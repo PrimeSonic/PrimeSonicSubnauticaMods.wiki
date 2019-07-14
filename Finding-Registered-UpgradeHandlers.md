@@ -33,7 +33,7 @@ internal class MyComponent
     private SubRoot cyclops;
     private TechType myUpgradeTechType;
 
-    // This private field wlil hold a reference to your UpgradeHandler,
+    // This private field will hold a reference to your UpgradeHandler,
     // but it starts out null when the component is first instantiated
     private UpgradeHandler myUpgradeHandler = null;
 
