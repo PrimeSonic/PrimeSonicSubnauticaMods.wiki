@@ -19,15 +19,22 @@ Provides a few tools for better cross-compatibility between mods
 ## `MCUServices.Register`
 Provides methods to register your own custom code to be used within the framework of MoreCyclopsUpgrades.  
 Here you can register the following:
-  - **UpgradeHandler**s: Defines how the Cyclops will respond to your new upgrade module.  
+#### UpgradeHandlers
+Defines how the Cyclops will respond to your new upgrade module.  
 These provide compatibility with the Auxiliary Upgrade Console along with a bunch of other features.
-  - **CyclopsCharger**s: Defines new ways for the Cyclops to recharge itself.  
+
+#### CyclopsChargers
+Defines new ways for the Cyclops to recharge itself.  
 These provide compatibility with the Power Info Icons.
-  - **PdaIconOverlay**: Defines additional text info that can be overlayed on top the upgrade module's icon when viewed in the PDA Equipment screen.  
+
+#### PdaIconOverlay
+Defines additional text info that can be overlayed on top the upgrade module's icon when viewed in 
+the PDA Equipment screen.  
 Allows you to display some info about the module's status without having to show it via ErrorMessage text.
-  - **AuxCyclopsManager**s: Defines a general catch-all class to attach to the Cyclops without it being a MonoBehavior.  
+
+#### AuxCyclopsManagers
+Defines a general catch-all class to attach to the Cyclops without it being a MonoBehavior.  
 Useful if you have lots of different parts involved in your upgrade and you need a single class to keep everything connected.
 
 ## `MCUServices.Find`
 Allows you to find all the above custom classes you've registered once they've been instantiated.  
-What you use this for is up to you.
