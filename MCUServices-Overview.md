@@ -38,3 +38,4 @@ Useful if you have lots of different parts involved in your upgrade and you need
 
 ## `MCUServices.Find`
 Allows you to find all the above custom classes you've registered once they've been instantiated.  
+If you need to do anything with your UpgradeHandler, CyclopsChargers, or Managers after they've been created, this is how you can fetch the instance.
