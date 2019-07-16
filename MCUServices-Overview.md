@@ -12,9 +12,9 @@ using MoreCyclopsUpgrades.API;
 **At this time, `MCUServices` branches off into 3 service collections.**
 
 ## `MCUServices.CrossMod`
-Provides a few tools for better cross-compatibility between mods
- - Useful for mods that all want to affect the Cyclops in similar ways or want to have interactions with other upgrades.
- - This part of the API will grow over time as new features are added once a need for them is identified.
+Provides a few tools for better cross-compatibility between mods.
+Useful for mods that all want to affect the Cyclops in similar ways or want to have interactions with other upgrades.  
+This part of the API will grow over time as new features are added once a need for them is identified.
 
 ## `MCUServices.Register`
 Provides methods to register your own custom code to be used within the framework of MoreCyclopsUpgrades.  
@@ -30,11 +30,11 @@ These provide compatibility with the Power Info Icons.
 #### PdaIconOverlay
 Defines additional text info that can be overlayed on top the upgrade module's icon when viewed in 
 the PDA Equipment screen.  
-Allows you to display some info about the module's status without having to show it via ErrorMessage text.
+These allow you to display some info about the module's status without having to show it via `ErrorMessage` text.
 
 #### AuxCyclopsManagers
 Defines a general catch-all class to attach to the Cyclops without it being a MonoBehavior.  
-Useful if you have lots of different parts involved in your upgrade and you need a single class to keep everything connected.
+Useful if you have lots of different parts involved in your mod and you need a single class to keep everything connected.
 
 ## `MCUServices.Find`
 Allows you to find all the above custom classes you've registered once they've been instantiated.  
