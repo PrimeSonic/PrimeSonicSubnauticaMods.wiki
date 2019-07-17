@@ -1,9 +1,9 @@
-### MoreCyclopsUpgrades API
+#### MoreCyclopsUpgrades API
 [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
 
 ---
 
-### Adding new Cyclops Upgrades
+#### Cyclops Upgrades
 [Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)
 
 [Single Upgrades](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)  
@@ -13,5 +13,15 @@
 [Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
 
 [Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)
+
+---
+
+#### Charging the Cyclops
+Coming later
+
+---
+
+#### Auxiliary Cyclops Managers
+Coming soon
 
 ---
