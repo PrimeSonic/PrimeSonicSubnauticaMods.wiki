@@ -2,6 +2,7 @@ The [CyclopsManager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob
 When modded Buildables were newly constructed inside the Cyclops or were being loaded from save data,  
 it was often the issue that the Buildable's main `Monobehavior` wasn't able to find the Cyclops `SubRoot` by looking through its own parent components.
 ```CSharp
+// From the buildable's main MonoBehavior
 private void Start()
 {
     SubRoot cyclops = this.gameObject.GetComponentInParent<SubRoot>();
@@ -10,6 +11,7 @@ private void Start()
 
 However, it _was_ possible to find the Buildable's component by starting at the Cyclops `SubRoot` and looking through its child components.
 ```CSharp
+// From the Aux Cyclops Manager
 internal void Find()
 {
     SubRoot cyclops = Cyclops;
