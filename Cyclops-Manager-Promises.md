@@ -26,7 +26,7 @@ What happens inside that method is up to you as long as it returns the `IAuxCycl
 And once you **Find** it, there's nothing tell you what you can or can't do with it.
 
 Your AuxCyclopsManager can be whatever you want it to be that suites your needs best.
-> As of version 4.0.5 of MoreCyclopsUpgrades, Auxiliary Cyclops Managers are added to the collection on demand, on the first `MCUServices.Find` call looking for one of that type.
+> As of version 4.0.5 of MoreCyclopsUpgrades, Auxiliary Cyclops Managers are added to the collection on demand when they are first requested by a call into `MCUServices.Find.AuxCyclopsManager`.
 
 ---
 
