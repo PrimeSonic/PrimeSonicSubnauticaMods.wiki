@@ -24,7 +24,7 @@ Coming later
 #### Auxiliary Cyclops Managers
 [Origin Story](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Origin-Story)
 
-~~Link Upgrades to Components~~
+[Cyclops Managers and You](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)
 
 More Coming soon
 
