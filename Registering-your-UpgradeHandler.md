@@ -5,7 +5,6 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 # Registering your `UpgradeHandler`
 Assuming you've read about `UpgradeHandler` and how to [create your own](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics), here you'll learn how to send it over to the MoreCyclopsUpgrades API.
 
-## 
 You may have noticed that the `UpgradeHandler` constructor requires a reference to the Cyclops `SubRoot`.
 ```CSharp
 public UpgradeHandler(TechType techType, SubRoot cyclops)
