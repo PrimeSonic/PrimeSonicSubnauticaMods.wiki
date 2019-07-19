@@ -4,18 +4,18 @@
 [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
 
 #### Cyclops Upgrades
-[Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)
+[The Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)
 
-[Single Upgrades](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)  
+[Single UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)  
 
-[Groups of Upgrades](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)
+[Grouped UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)
 
 [Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
 
 [Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)
 
 #### Charging the Cyclops
-~~Cyclops Charge Cycle~~
+~~The Cyclops Charge Cycle~~
 
 ~~Creating Cyclops Chargers~~
 
