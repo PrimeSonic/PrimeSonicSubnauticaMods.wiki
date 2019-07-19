@@ -40,6 +40,6 @@
 #### PDA Icon Overlays
 [Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
 
-~~Registering PDA Icon Overlays~~
+[Registering PDA Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 ---
