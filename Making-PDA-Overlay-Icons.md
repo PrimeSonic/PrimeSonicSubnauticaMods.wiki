@@ -25,20 +25,13 @@ internal class MyOverlay : IconOverlay
     }
 }
 ```
-What you do here is entirely up to do, but I would recommend using `MCUServices.Find.CyclopsUpgradeHandler` to locate the `UpgradeHandler` associated to this module and use that to drive what the text says.  
-Here's just some examples of this in action:
-- [Cyclops Auto Defense System](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsAutoZapper/ZapperIconOverlay.cs)
-- [Cyclops Bioreactor Booster](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsBioReactor/Management/BoosterOverlay.cs)
-- [Cyclops Engine Efficiency Modules](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsEngineUpgrades/Handlers/EngineOverlay.cs)
-- [Cyclops Speed Booster](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsSpeedUpgrades/SpeedOverlay.cs)
-
 Remember, all text updates must happen in the `UpdateText` method.  
-MoreCyclopsUpgrades will call this method at regular intervals while the PDA is displayed.  
-Once the PDA is closed, the icons will be cleared away.  
+MoreCyclopsUpgrades will call this method at regular intervals while the PDA is displayed and whenever an upgrade module is added or removed.  
+Once the PDA is closed, the icons will be cleared away and no more update calls will be made.  
 
-> You'll notice there is nothing in the `Find` APIs to locate your icon overlay class once registered.  
+> You'll notice there is nothing in the `Find` APIs to locate your registered icon overlay classes.  
 This is intentional as these class instances are created and destroyed on demand.  
-They don't persist like  `UpgradeHandlers` and there can even be multiple instances of the same handler if there are multiple instances of the same type of upgrade being viewed in the same upgrade console.  
+They don't persist like `UpgradeHandlers` and there can even be multiple instances of the same icon over lay class if there are multiple instances of the same type of upgrade being viewed in the same upgrade console.  
 
 ### What the `IconOverlay` base class gives you
 
@@ -62,7 +55,18 @@ base.Item
 ```CSharp
 base.TechType
 ```
-4. The actual `uGUI_ItemIcon` elements that is displaying the icon itself (for advanced users)
+4. The actual `uGUI_ItemIcon` element that is displaying the icon itself (for advanced users)
 ```CSharp
 base.Icon
 ```
+
+Ultimately, what you do with your icon overlay class is entirely up to you.  
+The base class provides you with a ton of tools to work with.  
+But since this is about displaying some relevant info about your custom cyclops upgrade, you might consider starting with a call to `MCUServices.Find.CyclopsUpgradeHandler` to locate the `UpgradeHandler` associated to this module and use that to drive what the text says.  
+Here's just some examples of this in action:
+- [Cyclops Auto Defense System](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsAutoZapper/ZapperIconOverlay.cs)
+- [Cyclops Bioreactor Booster](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsBioReactor/Management/BoosterOverlay.cs)
+- [Cyclops Engine Efficiency Modules](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsEngineUpgrades/Handlers/EngineOverlay.cs)
+- [Cyclops Speed Booster](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsSpeedUpgrades/SpeedOverlay.cs)
+
+And that's it. Now go make something great! 
