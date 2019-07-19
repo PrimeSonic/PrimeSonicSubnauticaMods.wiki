@@ -28,6 +28,11 @@ Coming later
 
 [Cyclops Managers and You](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)
 
-More Coming soon
+~~Registering Auxiliary Cyclops Managers~~
+
+#### PDA Icon Overlays
+[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
+
+~~Registering PDA Icon Overlays~~
 
 ---
