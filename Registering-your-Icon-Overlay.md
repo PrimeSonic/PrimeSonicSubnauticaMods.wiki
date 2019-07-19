@@ -27,16 +27,12 @@ public static class QPatch
         // Your patching code
         ....
         // In this pattern, you can pass the method by name
-        MCUServices.Register.CyclopsUpgradeHandler(CreateMyUpgradeHandlerMethod);
+        MCUServices.Register.PdaIconOverlay(myCyclopsUpgrade, CreateMyUpgradeHandlerMethod);
     }
 
-    private static CreateMyUpgradeHandlerMethod(TechType techType, CreateIconOverlay createEvent)
+    private static CreateMyIconOverlayMethod(uGUI_ItemIcon icon, InventoryItem upgradeModule)
     {
-        return new UpgradeHandler(myCyclopsUpgrade, cyclops)
-        {
-            // You could set up your UpgradeHandler right here
-            ....
-        };
+        return new MyIconOverlay(icon, upgradeModule);
     }
 }
 ```
@@ -60,13 +56,13 @@ public static class QPatch
 
 ---
 
-### Option 2 - Using a class that implements the `IUpgradeHandlerCreator` *interface*
+### Option 2 - Using a class that implements the [`IIconOverlayCreator`](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/PDA/IconOverlayCreator.cs) *interface*
 If passing methods as a parameter feels a little too weird to you, this alternative might serve you better.  
-This interface requires a class to implement a method named `CreateUpgradeHandler`.  
-Just as before, this `CreateUpgradeHandler` must
-1. Take in a `SubRoot cyclops` as its only parameter
-2. return an object that is or inherits from `UpgradeHandler`.
-> It is expected that you will pass the `SubRoot cyclops` reference to the `UpgradeHandler` constructor.
+This interface requires a class to implement a method named `CreateIconOverlay`.  
+Just as before, this `CreateIconOverlay` method
+1. Must take in one `ItemIcon` and one `InventoryItem` as its only parameters (in that order)
+2. Must return an object that is or inherits from `IconOverlay`.
+> It is expected that you will pass the `ItemIcon` and `InventoryItem` parameters to your Icon Overlay constructor.
 ```CSharp
 public static class QPatch
 {
@@ -76,26 +72,18 @@ public static class QPatch
         // Your patching code
         ....        
         var myMaker = new MyUpgradeHandlerMaker()
-        MCUServices.Register.CyclopsUpgradeHandler(myMaker);
+        MCUServices.Register.PdaIconOverlay(myCyclopsUpgrade, myMaker);
     }
 }
 
-internal class MyUpgradeHandlerMaker : IUpgradeHandlerCreator
+internal class MyUpgradeHandlerMaker : IIconOverlayCreator
 {
-    public UpgradeHandler CreateUpgradeHandler(SubRoot cyclops)
+    public IconOverlay CreateIconOverlay(uGUI_ItemIcon icon, InventoryItem upgradeModule)
     {
-        return new MyUpgradeHandler(cyclops);
+        return new MyIconOverlay(icon, upgradeModule);
     }
-}
-
-internal class MyUpgradeHandler : UpgradeHandler
-{
-    // You could also create your UpgradeHandler as a new class
-    internal MyUpgradeHandler(SubRoot cyclops) 
-         : base(QPatch.myCyclopsUpgrade, cyclop)
-    {
-    }
-    ....
 }
 ```
 
+And that's it.
+Once registered, your custom Icon Overlay will be used and updated whenever it comes up.
