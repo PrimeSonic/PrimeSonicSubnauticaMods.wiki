@@ -1,4 +1,6 @@
-#### MoreCyclopsUpgrades API
+## MoreCyclopsUpgrades
+
+#### MCU API 4.0
 [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
 
 ---
