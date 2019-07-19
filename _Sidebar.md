@@ -1,6 +1,6 @@
 ## MoreCyclopsUpgrades
 
-#### MCU API 4.0
+#### Intro to API 4.0
 [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
 
 ---
@@ -19,16 +19,23 @@
 ---
 
 #### Charging the Cyclops
-Coming later
+~~Cyclops Charge Cycle~~
 
+~~Creating Cyclops Chargers~~
+
+~~Registering Cyclops Chargers~~
+
+~~Finding Cyclops Chargers~~
 ---
 
 #### Auxiliary Cyclops Managers
 [Origin Story](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Origin-Story)
 
-[Cyclops Managers and You](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)
+[Cyclops Manager Promises](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)
 
-~~Registering Auxiliary Cyclops Managers~~
+~~Registering Auxiliary Managers~~
+
+~~Finding Auxiliary Managers~~
 
 #### PDA Icon Overlays
 [Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
