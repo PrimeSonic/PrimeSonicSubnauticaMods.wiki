@@ -40,7 +40,7 @@ void CyclopsUpgradeHandler(IUpgradeHandlerCreator handlerCreator);
 
 ---
 
-### Option 1 - Using a *method* that returns your `UpgradeHandler`
+### Option 1 - Using a *method* that returns your [`UpgradeHandler`](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Upgrades/UpgradeHandler.cs)
 This form takes in a `CreateUpgradeHandler` delegate method as its one parameter.  
 The `CreateUpgradeHandler` delegate defines this pattern: `UpgradeHandler CreateUpgradeHandler(SubRoot);`  
 This means that method to be used here.  
@@ -93,7 +93,7 @@ public static class QPatch
 
 ---
 
-### Option 2 - Using a class that implements the `IUpgradeHandlerCreator` *interface*
+### Option 2 - Using a class that implements the [`IUpgradeHandlerCreator`](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Upgrades/UpgradeHandlerCreator.cs) *interface*
 If passing methods as a parameter feels a little too weird to you, this alternative might serve you better.  
 This interface requires a class to implement a method named `CreateUpgradeHandler`.  
 Just as before, this `CreateUpgradeHandler` must
