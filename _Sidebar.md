@@ -14,6 +14,10 @@
 
 [Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)
 
+[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
+
+[Registering Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
+
 #### Charging the Cyclops
 ~~The Cyclops Charge Cycle~~
 
@@ -31,10 +35,5 @@
 ~~Registering Auxiliary Managers~~
 
 ~~Finding Auxiliary Managers~~
-
-#### PDA Icon Overlays
-[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
-
-[Registering PDA Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 ---
