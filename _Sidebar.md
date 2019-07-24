@@ -34,7 +34,7 @@
 
 [Creating Your Manager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-Auxiliary-Cyclops-Managers)
 
-~~Registering Auxiliary Managers~~
+[Registering Your Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-Auxiliary-Cyclops-Managers)
 
 ~~Finding Auxiliary Managers~~
 
