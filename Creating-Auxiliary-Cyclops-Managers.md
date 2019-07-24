@@ -12,6 +12,10 @@ internal class MyAuxManager : IAuxCyclopsManager
     }
 }
 ```
+> The `Initialize{SubRoot}` method will be called the first time the aux manager is needed,  
+giving you an extra change to perform any additional setup.  
+This happens the first time the `MCUServices.Find.AuxCyclopsManager` method is invoked by your mod.
+
 Your auxiliary cyclops manager can be a Unity `Monobehavior` or a plain class, it might inherit from another class or not.  
 It can be what you need it to be.
 
