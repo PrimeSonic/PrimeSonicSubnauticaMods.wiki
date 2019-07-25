@@ -4,38 +4,25 @@
 [MCUServices Overview](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/MCUServices-Overview)
 
 #### Cyclops Upgrades
-[The Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)
-
+[The Cyclops Upgrade Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Understanding-The-Cyclops-Upgrade-Cycle)  
 [Single UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/UpgradeHandler-Basics)  
-
-[Grouped UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)
-
-[Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
-
-[Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)
-
-[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
-
+[Grouped UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)  
+[Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)  
+[Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)  
+[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)  
 [Registering Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 #### Charging the Cyclops
-~~The Cyclops Charge Cycle~~
-
-~~Creating Cyclops Chargers~~
-
-~~Registering Cyclops Chargers~~
-
-~~Finding Cyclops Chargers~~
+~~The Cyclops Charge Cycle~~  
+~~Creating Cyclops Chargers~~  
+~~Registering Cyclops Chargers~~  
+~~Finding Cyclops Chargers~~  
 
 #### Auxiliary Cyclops Managers
-[Origin Story](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Origin-Story)
-
-[Cyclops Manager Promises](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)
-
-[Creating Your Manager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-Auxiliary-Cyclops-Managers)
-
-[Registering Your Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-Auxiliary-Cyclops-Managers)
-
+[Origin Story](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Origin-Story)  
+[Cyclops Manager Promises](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)  
+[Creating Your Manager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-Auxiliary-Cyclops-Managers)  
+[Registering Your Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-Auxiliary-Cyclops-Managers)  
 ~~Finding Auxiliary Managers~~
 
 ---
