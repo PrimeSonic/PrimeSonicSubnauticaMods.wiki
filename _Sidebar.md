@@ -23,6 +23,6 @@
 [Cyclops Manager Promises](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Promises)  
 [Creating Your Manager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-Auxiliary-Cyclops-Managers)  
 [Registering Your Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-Auxiliary-Cyclops-Managers)  
-~~Finding Auxiliary Managers~~
+[Finding Auxiliary Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Auxiliary-Cyclops-Managers)
 
 ---
