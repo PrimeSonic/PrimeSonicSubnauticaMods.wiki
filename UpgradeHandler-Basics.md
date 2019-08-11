@@ -3,7 +3,7 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 ---
 
 # Introducing the UpgradeHandler class
-The `UpgradeHandler` is a class that MoreCyclopsUpgrades uses to take action whenever matching upgrade module is found.  
+The `UpgradeHandler` is a class that MoreCyclopsUpgrades uses to take action whenever a matching upgrade module is found.  
 Cyclops upgrade modules, like every other item in the Subnautica code base, is identified by its `TechType` value.  
 
 Whenever MoreCyclopsUpgrades is checking the `TechType` values of all upgrade modules equipped in the Cyclops,  
