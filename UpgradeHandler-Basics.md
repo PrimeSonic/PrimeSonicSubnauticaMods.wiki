@@ -32,7 +32,7 @@ These here are the most basic ones you will want to be aware of as they correspo
 
 ---
 
-## Examples of Simple `UpgradeHandler`s
+## Examples of a Simple `UpgradeHandler`
 ```CSharp
 // Make sure you include this in your using statements to gain access to the UpgradeHandler class
 using MoreCyclopsUpgrades.API.Upgrades;
