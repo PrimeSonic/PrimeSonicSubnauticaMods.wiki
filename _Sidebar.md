@@ -9,7 +9,7 @@
 [Grouped UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Grouped-Upgrade-Handlers)  
 [Registering UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)  
 [Finding UpgradeHandlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)  
-[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)  
+[Creating Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Icon-Overlays)  
 [Registering Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 #### Charging the Cyclops
