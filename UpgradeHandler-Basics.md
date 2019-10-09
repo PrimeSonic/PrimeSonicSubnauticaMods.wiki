@@ -70,3 +70,8 @@ internal class CyclopsShieldUpgradeHandler : UpgradeHandler
     }
 }
 ```
+---
+If your upgrade module can't be self-contained and instead you need an external component to check if it is installed, you have a few options:
+
+1. For simple upgrades, you can pass your TechType value to the `HasUpgradeInstalled` method of the [MCU CrossMod Service](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/IMCUCrossMod.cs)
+2. [Find your upgrade handler](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers) and check the value of its `HasUpgrade` or `Count` properties.
