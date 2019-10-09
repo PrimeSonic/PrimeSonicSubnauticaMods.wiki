@@ -51,5 +51,11 @@ This is, admittedly, a bit of an outlier, and isn't normally present in MoreCycl
 However, this is example how the modded Cyclops Solar and Thermal Chargers work.
 > The `StackingGroupHandler` and its individual `StackingUpgradeHandler` instances behave very similarly to how the `TieredGroupHandler` works.  
  The `StackingGroupHandler` exposes the method `int TierCount(TechType tier)`, allowing you to track how many copies of each upgrade module were found.
+---
+If your upgrade module can't be self-contained and instead you need an external component to check if it is installed, you have a few options:
+
+1. For simple upgrades, you can pass your TechType value to the `HasUpgradeInstalled` method of the [MCU CrossMod Service](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/IMCUCrossMod.cs)
+2. [Find your upgrade handler](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers) and check the value of its `HighestValue` property.
+
 
 This one is a bit odd, so reach out on [Discord](https://discord.gg/UpWuWwq) if you think you will need it and have questions.
