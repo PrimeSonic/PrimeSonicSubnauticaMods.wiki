@@ -10,7 +10,7 @@ Same as with the UpgradeHandlers and CyclopsChargers, the IconOverlays are also 
 This means that MoreCyclosUpgrades will handle when your IconOverlay class will be constructed and updated.
 
 ## Creating your Icon Overlay Class
-Your custom icon overlay class starts be inheriting from the abstract [IconOverlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/PDA/IconOverlay.cs) class.
+Your custom icon overlay class starts by inheriting from the abstract [IconOverlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/PDA/IconOverlay.cs) class.
 ```CSharp
 internal class MyOverlay : IconOverlay
 {
