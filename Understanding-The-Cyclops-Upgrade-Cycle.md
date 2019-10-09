@@ -29,3 +29,9 @@ Stacking or tiered upgrade modules (like Depth and Engine upgrades) need to be f
 `UpgradeHandlers` that need to take action on having no upgrades found will act here.
 
 Every time an upgrade module is added or removed from any Cyclops upgrade module, the `subModulesDirty` field is set to `true` and these events all happen again on the next `Update` cycle.
+---
+If you need to check if an upgrade module is installed outside of the upgrade handling cycle,  
+then you have a few options
+
+1. For simply checking if a single upgrade is installed or not, you can pass your TechType value to the `HasUpgradeInstalled` method of the [MCU CrossMod Service](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/IMCUCrossMod.cs)
+2. You can also [find your upgrade handler](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers) and check its public properties.
