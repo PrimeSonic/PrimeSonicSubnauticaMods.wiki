@@ -107,8 +107,9 @@ internal class MyComponent
 }
 ```
 > **Remember to check for null!**  
-If you are calling `MCUServices.Find` from a Monobehavior or some other component capable of active on its own,  
+If you are calling `MCUServices.Find` from a Monobehavior or some other component capable of being active on its own,  
 then you absolutely must check for nulls.  
 If the Upgrade Handlers aren't ready by the time you are calling into `MCUServices.Find`, then you will get a `null` return value.  
-Your code should  treat a null `UpgradeHandler` the same as not having the upgrade installed at all.
+Remember, the Cyclops is loaded in parts, and it goes through a full upgrade cycle when loading in.  
+So treat a null UpgradeHandler as simply "not ready yet".
 
