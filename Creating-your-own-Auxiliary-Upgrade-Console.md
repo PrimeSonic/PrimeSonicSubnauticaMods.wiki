@@ -3,95 +3,18 @@
 # **`AuxiliaryUpgradeConsole`** - Your very own upgrade console made easy
 
 The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
-
-Here are the parts of the `AuxiliaryUpgradeConsole` you will interact with:
-```CS
-namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statements
-{
-    /// <summary>
-    /// The core functionality of an Auxiliary Upgrade Console.<para/>
-    /// Handles basic player interaction, save data, and connecting with the Cyclops sub.
-    /// </summary>
-    /// <seealso cref="HandTarget" />
-    /// <seealso cref="IHandTarget" />
-    /// <seealso cref="IProtoEventListener" />
-    /// <seealso cref="ICyclopsBuildable" />
-    public abstract class AuxiliaryUpgradeConsole : HandTarget, ICyclopsBuildable, IUpgradeSlots // HandTarget implements MonoBehaviour
-    {
-        /// <summary>
-        /// The total number of upgrade slots. This value is constant.
-        /// </summary>
-        public const int TotalSlots = 6;
-
-        /// <summary>
-        /// A read-only collection of the upgrade slot names. These will be used to set up upgrade slots in <see cref="Modules"/>.
-        /// </summary>
-        public static readonly IEnumerable<string> SlotNames = new string[TotalSlots]
-        {
-            "Module1",
-            "Module2",
-            "Module3",
-            "Module4",
-            "Module5",
-            "Module6"
-        };
-
-        /// <summary>
-        /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
-        /// By default, this will display the same text as the original AuxUpgradeConsole.
-        /// </summary>
-        /// <value>
-        /// The on hover text to display.
-        /// </value>
-        protected virtual string OnHoverText { get; } // Overriding this is optional
-
-        /// <summary>
-        /// Invoked after <see cref="OnEquip(string, InventoryItem)"/> has finished handling the added item.
-        /// </summary>
-        public virtual void OnSlotEquipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
-
-        /// <summary>
-        /// Invoked after <see cref="OnUnequip(string, InventoryItem)"/> has finished handling the removed item.
-        /// </summary>
-        public virtual void OnSlotUnequipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
-
-        /// <summary>
-        /// The root object container for the <see cref="Equipment"/> modules.
-        /// </summary>
-        public ChildObjectIdentifier ModulesRoot;
-
-        /// <summary>
-        /// Gets the equipment modules.
-        /// </summary>
-        public Equipment Modules { get; }
-
-        /// <summary>
-        /// Gets a value indicating whether this buildable is connected to the Cyclops.
-        /// </summary>
-        /// <value>
-        ///   <c>true</c> if this buildable is connected to cyclops; otherwise, <c>false</c>.
-        /// </value>
-        /// <see cref="ICyclopsBuildable"/>
-        /// <seealso cref="BuildableManager{BuildableMono}.ConnectWithManager(BuildableMono)" />
-        public bool IsConnectedToCyclops { get; }
-
-        /// <summary>
-        /// Gets the upgrade slots for this upgrade console.
-        /// </summary>
-        /// <remarks>Value not initialized until after <see cref="Awake"/> is run.</remarks>
-        public IEnumerable<UpgradeSlot> UpgradeSlots { get; } // In case you need to check over all of the upgrade slots
-    }
-}
-```
 To get started creating your own Auxiliary Upgrade Console Component, create yourself a class that implements `AuxiliaryUpgradeConsole`.
 ```CS
 using MoreCyclopsUpgrades.API.Buildables;
 
 internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
 {
-    // Override any of virtual methods and customize your upgrade console
+    // Override any of virtual methods and customize how your upgrade console behaves
 }
 ```
+
+---
+
 # So what will [AuxiliaryUpgradeConsole]() do for me?
 This base class will actually handle a lot of things for you, such as:
 - Manage the `Equipment` and upgrade modules
@@ -100,16 +23,57 @@ This base class will actually handle a lot of things for you, such as:
 - And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console
 All this is to say that the only thing you will _really_ need to take care of yourself is how you want your aux upgrade console to look and how that look will change when upgrade modules are added and removed.
 
-# **Remember the Constructable!**
+---
+
+# **Remember the Constructable component**
 Like any [Buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-the-easier-way) item you mod into the game, your aux upgrade console must have a `Constructable` component.  
 If your prefab didn't include one already, you will need to add it yourself.  
 And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
 You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
 
+---
+
 # Just add it like any other custom component
 Once you have your `buildable` set up, remember to add your aux upgrade console component to the `GameObject`.  
 The code in the `AuxiliaryUpgradeConsole` base class will take action once you build your custom console in the Cyclops.  
+```CS
+// In your ModPrefab class
+public override GameObject GetGameObject()
+{
+    var obj = GameObject.Instantiate(<your prefab here>);
+. . . .
+    obj.AddComponent<AuxCyUpgradeConsoleMono>();
+. . . .
+    return obj;
+}
+```
+
+---
 
 # Six Upgrade Slots Only
 To maintain some consistency and prevent any one upgrade console from being too powerful,  
 all upgrade consoles are limited to **six** slots. No more, no less.
+
+---
+
+# Customizing your upgrade console's functions
+
+### Members you can `override`
+The `AuxiliaryUpgradeConsole` class offers several virtual methods you can override.
+Member|Usage|Default Behavior|Notes
+-|-|-|-
+**OnHoverText**|Configures what text to display when the player hovers the cursor over the buildable|Returns the same hover text as the original aux upgrade console|You a recommended to use SMLHelper's [LanguageHelper](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Interfaces/ILanguageHandler.cs) to set a language line and using `Language.main.Get` instead of returning a literal string.
+**OnSlotEquipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a new module is added.|The original aux upgrade console uses these events to update its displayed icons.
+**OnSlotUnequipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a module is removed.|The original aux upgrade console uses these events to update its displayed icons.
+**OnHandHover**|Handles `IHandTarget` behavior|Displays the standard hand icon and `OnHoverText`|Override if you want to handle player-hover events yourself.
+**OnHandClick**|Handles `IHandTarget` behavior|Invokes the protected method `OpenEquipmentScreen`|Override if you want to handle player-click events yourself.<br>_**You will need to call `OpenEquipmentScreen` from your own code if you do!**_
+
+### Members you can access
+There are various public and protected members in `AuxiliaryUpgradeConsole` that you can use from your own code.
+Member|Usage|Notes
+-|-|-
+**AuxiliaryUpgradeConsole.SlotNames**|A `public static IEnumerable<string>` field that provides enumeration of all Equipment slot names|Used mostly internally but it's here if you need it. _see also `UpgradeSlots`_.
+**Equipment Modules { get; }**|A reference to the `Equipment` that houses the upgrade module slots.|Use if you ever need to check what's installed in the upgrade console.
+**bool IsConnectedToCyclops { get; }**|Returns true once the upgrade console has finished connecting with MoreCyclopsUpgrades.|Check if you want to be sure the upgrade console is ready start doing things.
+**IEnumerable<UpgradeSlot> UpgradeSlots { get; }**|Provides an enumeration of `[UpgradeSlot]()` structs.<br>Contains simplified methods for checking what's inside that slot.|Used mostly internally as a way to go through all upgrade slots across all upgrade consoles. It's here if you have a need for it.
+**OpenEquipmentScreen**|A protected method that opens the PDA's Equipment screen for this upgrade module.|You will need to call this method from your code if you override `OnHandClick`.
