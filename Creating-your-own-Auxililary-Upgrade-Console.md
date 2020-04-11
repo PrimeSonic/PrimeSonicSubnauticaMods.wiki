@@ -1,0 +1,64 @@
+> Coming in version **5.0**, you can now add your own Auxiliary Upgrade Consoles, in whatever size or shape you want.
+
+# **`AuxiliaryUpgradeConsole`** - Your very own upgrade console made easy
+
+The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
+
+Here is the parts of it you will interact with:
+```CS
+namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statements
+{
+    /// <summary>
+    /// The core functionality of an Auxiliary Upgrade Console.<para/>
+    /// Handles basic player interaction, save data, and connecting with the Cyclops sub.
+    /// </summary>
+    /// <seealso cref="HandTarget" />
+    /// <seealso cref="IHandTarget" />
+    /// <seealso cref="IProtoEventListener" />
+    /// <seealso cref="ICyclopsBuildable" />
+    public abstract class AuxiliaryUpgradeConsole : HandTarget // HandTarget implements MonoBehaviour
+    {
+        /// <summary>
+        /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
+        /// By default, this will display the same text as the original AuxUpgradeConsole.
+        /// </summary>
+        /// <value>
+        /// The on hover text to display.
+        /// </value>
+        protected virtual string OnHoverText { get; } // Overriding this is optional
+
+        /// <summary>
+        /// Updates the visuals of the upgarde console.<para/>
+        /// This is invoked during Awake() and every time the player adds or removes an upgrade module.
+        /// </summary>
+        protected abstract void UpdateVisuals(); // You must provide your own implementation for this
+    }
+}
+```
+To get started creating your own Auxiliary Upgrade Console Component, create yourself a class that implements `AuxiliaryUpgradeConsole`.
+```CS
+using MoreCyclopsUpgrades.API.Buildables;
+
+internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
+{
+    protected override void UpdateVisuals()
+    {
+        // Handle your visual updates here
+        // Remember that this only run whenever upgrade modules are added or removed
+    }
+}
+```
+# So what will [AuxiliaryUpgradeConsole]() do for me?
+This base class will actually handle a lot of things for you, such as:
+- Manage the `Equipment` and upgrade modules
+- Handle player interaction via the `HandTarget` methods
+- Deal with reading and writing of the custom save data for the console and its installed upgrade modules
+- And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console
+All this is to say that the only thing you will _really_ need to take care of yourself is how you want your aux upgrade console to look and how that look will change when upgrade modules are added and removed.
+
+# **Remember the Constructable!**
+Like any [Buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-the-easier-way) item you mod into the game, your aux upgrade console must have a `Constructable` component.  
+If your prefab didn't include one already, you will need to add it yourself.  
+And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
+You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
+
