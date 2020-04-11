@@ -62,7 +62,7 @@ all upgrade consoles are limited to **six** slots. No more, no less.
 The `AuxiliaryUpgradeConsole` class offers several virtual methods you can override.
 Member|Usage|Default Behavior|Notes
 -|-|-|-
-**OnHoverText**|Configures what text to display when the player hovers the cursor over the buildable|Returns the same hover text as the original aux upgrade console|You a recommended to use SMLHelper's [LanguageHelper](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Interfaces/ILanguageHandler.cs) to set a language line and using `Language.main.Get` instead of returning a literal string.
+**OnHoverText**|Configures what text to display when the player hovers the cursor over the buildable|Returns the same hover text as the original aux upgrade console|It's recommended to use SMLHelper's [LanguageHelper](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Interfaces/ILanguageHandler.cs) to set a language line and use `Language.main.Get` to fetch the string instead of returning a literal string.
 **OnSlotEquipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a new module is added.|The original aux upgrade console uses these events to update its displayed icons.
 **OnSlotUnequipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a module is removed.|The original aux upgrade console uses these events to update its displayed icons.
 **OnHandHover**|Handles `IHandTarget` behavior|Displays the standard hand icon and `OnHoverText`|Override if you want to handle player-hover events yourself.
