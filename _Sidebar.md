@@ -25,4 +25,4 @@ _Ask if you want these_
 [Creating Your Manager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-Auxiliary-Cyclops-Managers)  
 [Registering Your Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-Auxiliary-Cyclops-Managers)  
 [Finding Auxiliary Managers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Auxiliary-Cyclops-Managers)  
-Creating your own _Coming Soon_
+**[Creating your own](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-your-own-Auxililary-Upgrade-Console)** _Coming Soon with 5.0_
