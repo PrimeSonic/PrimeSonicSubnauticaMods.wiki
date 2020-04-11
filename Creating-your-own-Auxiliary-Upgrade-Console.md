@@ -37,6 +37,15 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
         };
 
         /// <summary>
+        /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
+        /// By default, this will display the same text as the original AuxUpgradeConsole.
+        /// </summary>
+        /// <value>
+        /// The on hover text to display.
+        /// </value>
+        protected virtual string OnHoverText { get; } // Overriding this is optional
+
+        /// <summary>
         /// Invoked after <see cref="OnEquip(string, InventoryItem)"/> has finished handling the added item.
         /// </summary>
         public virtual void OnSlotEquipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
@@ -45,15 +54,6 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
         /// Invoked after <see cref="OnUnequip(string, InventoryItem)"/> has finished handling the removed item.
         /// </summary>
         public virtual void OnSlotUnequipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
-
-        /// <summary>
-        /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
-        /// By default, this will display the same text as the original AuxUpgradeConsole.
-        /// </summary>
-        /// <value>
-        /// The on hover text to display.
-        /// </value>
-        protected virtual string OnHoverText { get; } // Overriding this is optional
 
         /// <summary>
         /// The root object container for the <see cref="Equipment"/> modules.
@@ -89,7 +89,7 @@ using MoreCyclopsUpgrades.API.Buildables;
 
 internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
 {
-    
+    // Override any of virtual methods and customize your upgrade console
 }
 ```
 # So what will [AuxiliaryUpgradeConsole]() do for me?
