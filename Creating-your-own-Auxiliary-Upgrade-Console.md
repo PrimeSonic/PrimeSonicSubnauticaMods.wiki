@@ -30,6 +30,24 @@ Like any [Buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-
 If your prefab didn't include one already, you will need to add it yourself.  
 And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
 You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
+```CS
+// In your ModPrefab class
+public override GameObject GetGameObject()
+{
+    var obj = GameObject.Instantiate(<your prefab here>);
+. . . .
+    Constructable constructible = obj.EnsureComponent<Constructable>(); // You can use GetComponent if you know it will be there
+    constructible.allowedInBase = false; // Do not allow this in a normal base
+    constructible.allowedInSub = true; // Allow only in the Cyclops sub
+    constructible.allowedOutside = false; // Not allowed outside
+    constructible.controlModelState = true;
+    constructible.rotationEnabled = true;
+    constructible.techType = this.TechType;
+    constructible.model = <your chosen or custom model here>;
+. . . .
+    return obj;
+}
+```
 
 ---
 
