@@ -16,7 +16,7 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
     /// <seealso cref="IHandTarget" />
     /// <seealso cref="IProtoEventListener" />
     /// <seealso cref="ICyclopsBuildable" />
-    public abstract class AuxiliaryUpgradeConsole : HandTarget // HandTarget implements MonoBehaviour
+    public abstract class AuxiliaryUpgradeConsole : HandTarget, ICyclopsBuildable, IUpgradeSlots // HandTarget implements MonoBehaviour
     {
         /// <summary>
         /// The total number of upgrade slots. This value is constant.
@@ -105,6 +105,10 @@ Like any [Buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-
 If your prefab didn't include one already, you will need to add it yourself.  
 And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
 You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
+
+# Just add it like any other custom component
+Once you have your `buildable` set up, remember to add your aux upgrade console component to the `GameObject`.  
+The code in the `AuxiliaryUpgradeConsole` base class will take action once you build your custom console in the Cyclops.  
 
 # Six Upgrade Slots Only
 To maintain some consistency and prevent any one upgrade console from being too powerful,  
