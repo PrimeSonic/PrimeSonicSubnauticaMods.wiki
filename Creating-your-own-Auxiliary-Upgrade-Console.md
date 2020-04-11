@@ -39,12 +39,12 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
         /// <summary>
         /// Invoked after <see cref="OnEquip(string, InventoryItem)"/> has finished handling the added item.
         /// </summary>
-        public virtual void OnSlotEquipped(string slot, InventoryItem item) { } // Override this to handle things like visual feedback on your upgrade console
+        public virtual void OnSlotEquipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
 
         /// <summary>
         /// Invoked after <see cref="OnUnequip(string, InventoryItem)"/> has finished handling the removed item.
         /// </summary>
-        public virtual void OnSlotUnequipped(string slot, InventoryItem item) { } // Override this to handle things like visual feedback on your upgrade console
+        public virtual void OnSlotUnequipped(string slot, InventoryItem item) { } // You're encouraged to override this to handle things like visual feedback on your upgrade console
 
         /// <summary>
         /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
@@ -79,7 +79,7 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
         /// Gets the upgrade slots for this upgrade console.
         /// </summary>
         /// <remarks>Value not initialized until after <see cref="Awake"/> is run.</remarks>
-        public IEnumerable<UpgradeSlot> UpgradeSlots { get; }
+        public IEnumerable<UpgradeSlot> UpgradeSlots { get; } // In case you need to check over all of the upgrade slots
     }
 }
 ```
