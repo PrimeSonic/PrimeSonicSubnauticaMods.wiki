@@ -4,7 +4,7 @@
 
 The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
 
-Here is the parts of it you will interact with:
+Here are the parts of the `AuxiliaryUpgradeConsole` you will interact with:
 ```CS
 namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statements
 {
@@ -19,6 +19,34 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
     public abstract class AuxiliaryUpgradeConsole : HandTarget // HandTarget implements MonoBehaviour
     {
         /// <summary>
+        /// The total number of upgrade slots. This value is constant.
+        /// </summary>
+        public const int TotalSlots = 6;
+
+        /// <summary>
+        /// A read-only collection of the upgrade slot names. These will be used to set up upgrade slots in <see cref="Modules"/>.
+        /// </summary>
+        public static readonly IEnumerable<string> SlotNames = new string[TotalSlots]
+        {
+            "Module1",
+            "Module2",
+            "Module3",
+            "Module4",
+            "Module5",
+            "Module6"
+        };
+
+        /// <summary>
+        /// Invoked after <see cref="OnEquip(string, InventoryItem)"/> has finished handling the added item.
+        /// </summary>
+        public virtual void OnSlotEquipped(string slot, InventoryItem item) { } // Override this to handle things like visual feedback on your upgrade console
+
+        /// <summary>
+        /// Invoked after <see cref="OnUnequip(string, InventoryItem)"/> has finished handling the removed item.
+        /// </summary>
+        public virtual void OnSlotUnequipped(string slot, InventoryItem item) { } // Override this to handle things like visual feedback on your upgrade console
+
+        /// <summary>
         /// Gets the text to display when the player's cursor hovers over this upgrade console.<para/>
         /// By default, this will display the same text as the original AuxUpgradeConsole.
         /// </summary>
@@ -28,10 +56,30 @@ namespace MoreCyclopsUpgrades.API.Buildables // Add this to your using statement
         protected virtual string OnHoverText { get; } // Overriding this is optional
 
         /// <summary>
-        /// Updates the visuals of the upgarde console.<para/>
-        /// This is invoked during Awake() and every time the player adds or removes an upgrade module.
+        /// The root object container for the <see cref="Equipment"/> modules.
         /// </summary>
-        protected abstract void UpdateVisuals(); // You must provide your own implementation for this
+        public ChildObjectIdentifier ModulesRoot;
+
+        /// <summary>
+        /// Gets the equipment modules.
+        /// </summary>
+        public Equipment Modules { get; }
+
+        /// <summary>
+        /// Gets a value indicating whether this buildable is connected to the Cyclops.
+        /// </summary>
+        /// <value>
+        ///   <c>true</c> if this buildable is connected to cyclops; otherwise, <c>false</c>.
+        /// </value>
+        /// <see cref="ICyclopsBuildable"/>
+        /// <seealso cref="BuildableManager{BuildableMono}.ConnectWithManager(BuildableMono)" />
+        public bool IsConnectedToCyclops { get; }
+
+        /// <summary>
+        /// Gets the upgrade slots for this upgrade console.
+        /// </summary>
+        /// <remarks>Value not initialized until after <see cref="Awake"/> is run.</remarks>
+        public IEnumerable<UpgradeSlot> UpgradeSlots { get; }
     }
 }
 ```
@@ -41,11 +89,7 @@ using MoreCyclopsUpgrades.API.Buildables;
 
 internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
 {
-    protected override void UpdateVisuals()
-    {
-        // Handle your visual updates here
-        // Remember that this only run whenever upgrade modules are added or removed
-    }
+    
 }
 ```
 # So what will [AuxiliaryUpgradeConsole]() do for me?
@@ -62,3 +106,6 @@ If your prefab didn't include one already, you will need to add it yourself.
 And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
 You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
 
+# Six Upgrade Slots Only
+To maintain some consistency and prevent any one upgrade console from being too powerful,  
+all upgrade consoles are limited to **six** slots. No more, no less.
