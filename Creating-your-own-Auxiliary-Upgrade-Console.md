@@ -20,8 +20,8 @@ This base class will actually handle a lot of things for you, such as:
 - Manage the `Equipment` and upgrade modules
 - Handle player interaction via the `HandTarget` methods
 - Deal with reading and writing of the custom save data for the console and its installed upgrade modules
-- And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console
-All this is to say that the only thing you will _really_ need to take care of yourself is how you want your aux upgrade console to look and how that look will change when upgrade modules are added and removed.
+- And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console.  
+All this is to say that the only thing you will _really_ need to take care of yourself is how you want your aux upgrade console to look and how respond to upgrade modules being added and removed.
 
 ---
 
