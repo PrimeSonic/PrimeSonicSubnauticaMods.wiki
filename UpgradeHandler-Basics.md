@@ -41,7 +41,7 @@ Using the above events, here's two different ways you could create an `UpgradeHa
 
 Using the `OnClearUpgrades` and `OnUpgradeCounted` events.  
 ```CSharp
-var csm = new UpgradeHandler(TechType.CyclopsShieldModule, cyclops)
+return new UpgradeHandler(TechType.CyclopsShieldModule, cyclops)
 {
     OnClearUpgrades = () => { cyclops.shieldUpgrade = false; },
     OnUpgradeCounted = () => { cyclops.shieldUpgrade = true; }
@@ -54,6 +54,7 @@ csm.OnFinishedUpgrades = () =>
 {
     cyclops.shieldUpgrade = csm.HasUpgrade;
 };
+return csm;
 ```
 Making your own UpgradeHandler class
 ```CSharp
