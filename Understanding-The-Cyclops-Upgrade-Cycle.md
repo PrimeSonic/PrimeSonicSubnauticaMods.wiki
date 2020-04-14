@@ -28,8 +28,10 @@ Any final handling can be performed here for upgrade types that need to know the
 Stacking or tiered upgrade modules (like Depth and Engine upgrades) need to be fully counted before they can be enabled.  
 `UpgradeHandlers` that need to take action on having no upgrades found will act here.
 
-Every time an upgrade module is added or removed from any Cyclops upgrade module, the `subModulesDirty` field is set to `true` and these events all happen again on the next `Update` cycle.
+**Every time an upgrade module is added or removed from any Cyclops upgrade module, the `subModulesDirty` field is set to `true` and these events all happen again on the next `Update` cycle.**
+
 ---
+
 If you need to check if an upgrade module is installed outside of the upgrade handling cycle,  
 then you have a few options
 
