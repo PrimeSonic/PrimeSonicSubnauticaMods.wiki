@@ -135,7 +135,7 @@ internal class MyUpgradeHandler : UpgradeHandler
 ---
 
 There are many different ways to set up your `UpgradeHandler`,  
-but registering it with `MCUServices` boils down to either passing in a method that confirms to the `CreateUpgradeHandler` delegate -or- a class that implements `IUpgradeHandlerCreator` interface.
+but registering it with `MCUServices` boils down to either passing in a method that conforms to the `CreateUpgradeHandler` delegate -_or_- a class that implements `IUpgradeHandlerCreator` interface.
 
 Either way, what you are doing is providing the API with a way to create your UpgradeHandler when the Cyclops is being set up.
 
