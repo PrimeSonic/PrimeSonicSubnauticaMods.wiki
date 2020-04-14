@@ -16,9 +16,9 @@ The API isn't asking you to provide your actual `UpgradeHandler`, but rather to 
 This is known as an [Abstract Factory Pattern](https://sourcemaking.com/design_patterns/abstract_factory).
 
 Everything starts with a call into `MCUServices.Register.CyclopsUpgradeHandler`.
-You'll notice that the parameter for this method isn't an `UpgradeHandler` instances, but instead it's expecting something that can `return` a new `UpgradeHandler` when called.
+You'll notice that the parameter for this method isn't an `UpgradeHandler` instance, but instead it's expecting something that can `return` a new `UpgradeHandler` when called.
 
-The only rule is that this call **must** happen within Patch time.  
+The only rule is that this registration call **must** happen within Patch time.  
 Once a Cyclops has been loaded into the game, it's too late.
 
 The API offers a few different ways you can do this, so you can choose whichever style you find most comfortable.
