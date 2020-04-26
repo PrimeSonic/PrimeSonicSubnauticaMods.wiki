@@ -91,7 +91,7 @@ Member|Usage|Default Behavior|Notes
 There are various public and protected members in `AuxiliaryUpgradeConsole` that you can use from your own code.
 Member|Usage|Notes
 -|-|-
-**`SlotNames`**|A `public static IEnumerable<string>` field that provides enumeration of all Equipment slot names|Used mostly internally but it's here if you need it. _see also `UpgradeSlots`_.
+**`SlotNames`**|A `public static` field that provides an enumeration of all Equipment slot names.|Used mostly internally but it's here if you need it. _see also `UpgradeSlots`_.
 **`Modules`**|A `public` reference to the `Equipment` that houses the upgrade module slots.|Use if you ever need to check what's installed in the upgrade console.
 **`IsConnectedToCyclops`**|A `public` property that returns `true` once the upgrade console has finished connecting with MoreCyclopsUpgrades.|Check if you want to be sure the upgrade console is ready start doing things.
 **`UpgradeSlots`**|A `public` enumeration of [`UpgradeSlot`]() structs.<br>Contains simplified methods for checking what's inside that slot.|Used mostly internally as a way to go through all upgrade slots across all upgrade consoles. It's here if you have a need for it.
