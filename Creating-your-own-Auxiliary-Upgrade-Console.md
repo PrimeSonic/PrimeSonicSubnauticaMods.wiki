@@ -1,6 +1,6 @@
 > Coming in version **5.0**, you can now add your own Auxiliary Upgrade Consoles, in whatever size or shape you want.
 
-# **`AuxiliaryUpgradeConsole`** - Your very own upgrade console made easy
+# **`AuxiliaryUpgradeConsole`**<br>Your very own upgrade console made easy
 
 The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
 To get started creating your own Auxiliary Upgrade Console Component, create yourself a class that implements `AuxiliaryUpgradeConsole`.
