@@ -1,6 +1,6 @@
 > Coming in version **5.0**, you can now add your own Auxiliary Upgrade Consoles, in whatever size or shape you want.
 
-# **`AuxiliaryUpgradeConsole`**<br>Your very own upgrade console made easy
+# New public API class: `AuxiliaryUpgradeConsole`<br>Your very own cyclops upgrade console made easy
 
 The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
 To get started creating your own Auxiliary Upgrade Console Component, create yourself a class that implements `AuxiliaryUpgradeConsole`.
@@ -52,7 +52,7 @@ public override GameObject GetGameObject()
 
 ---
 
-# Add it like any other custom component
+# Add your `AuxiliaryUpgradeConsole` like any other custom component
 Once you have your `buildable` set up, remember to add your aux upgrade console component to the `GameObject`.  
 The code in the `AuxiliaryUpgradeConsole` base class will take action once you build your custom console in the Cyclops.  
 ```CS
@@ -61,7 +61,7 @@ public override GameObject GetGameObject()
 {
     var obj = GameObject.Instantiate(<your prefab here>);
 . . . .
-    obj.AddComponent<MyCyclopsUpgradeConsole>();
+    obj.AddComponent<MyCyclopsUpgradeConsole>(); // Implements AuxiliaryUpgradeConsole
 . . . .
     return obj;
 }
@@ -77,22 +77,22 @@ all upgrade consoles are limited to **six** slots. No more, no less.
 
 # Customizing your upgrade console's functions
 
-### Members you can `override`
+## Members you can **`override`**
 The `AuxiliaryUpgradeConsole` class offers several virtual methods you can override.
 Member|Usage|Default Behavior|Notes
 -|-|-|-
-**OnHoverText**|Configures what text to display when the player hovers the cursor over the buildable|Returns the same hover text as the original aux upgrade console|It's recommended to use SMLHelper's [LanguageHelper](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Interfaces/ILanguageHandler.cs) to set a language line and use `Language.main.Get` to fetch the string instead of returning a literal string.
-**OnSlotEquipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a new module is added.|The original aux upgrade console uses these events to update its displayed icons.
-**OnSlotUnequipped**|Does nothing by default|You can use this to set up how your upgrade console will react when a module is removed.|The original aux upgrade console uses these events to update its displayed icons.
-**OnHandHover**|Handles `IHandTarget` behavior|Displays the standard hand icon and `OnHoverText`|Override if you want to handle player-hover events yourself.
-**OnHandClick**|Handles `IHandTarget` behavior|Invokes the protected method `OpenEquipmentScreen`|Override if you want to handle player-click events yourself.<br>_**You will need to call `OpenEquipmentScreen` from your own code if you do!**_
+**`OnHoverText`**|Configures what text to display when the player hovers the cursor over the buildable|Returns the same hover text as the original aux upgrade console|It's recommended to use SMLHelper's [LanguageHelper](https://github.com/SubnauticaModding/SMLHelper/blob/master/SMLHelper/Interfaces/ILanguageHandler.cs) to set a language line and use `Language.main.Get` to fetch the string instead of returning a literal string.
+**`OnSlotEquipped`**|Does nothing by default|You can use this to set up how your upgrade console will react when a new module is added.|The original aux upgrade console uses these events to update its displayed icons.
+**`OnSlotUnequipped`**|Does nothing by default|You can use this to set up how your upgrade console will react when a module is removed.|The original aux upgrade console uses these events to update its displayed icons.
+**`OnHandHover`**|Handles `IHandTarget` behavior|Displays the standard hand icon and `OnHoverText`|Override if you want to handle player-hover events yourself.
+**`OnHandClick`**|Handles `IHandTarget` behavior|Invokes the protected method `OpenEquipmentScreen`|Override if you want to handle player-click events yourself.<br>_**You will need to call `OpenEquipmentScreen` from your own code if you do!**_
 
-### Members you can access
+## Members you can **access**
 There are various public and protected members in `AuxiliaryUpgradeConsole` that you can use from your own code.
 Member|Usage|Notes
 -|-|-
-**AuxiliaryUpgradeConsole.SlotNames**|A `public static IEnumerable<string>` field that provides enumeration of all Equipment slot names|Used mostly internally but it's here if you need it. _see also `UpgradeSlots`_.
-**Equipment Modules { get; }**|A reference to the `Equipment` that houses the upgrade module slots.|Use if you ever need to check what's installed in the upgrade console.
-**bool IsConnectedToCyclops { get; }**|Returns true once the upgrade console has finished connecting with MoreCyclopsUpgrades.|Check if you want to be sure the upgrade console is ready start doing things.
-**IEnumerable<UpgradeSlot> UpgradeSlots { get; }**|Provides an enumeration of [UpgradeSlot]() structs.<br>Contains simplified methods for checking what's inside that slot.|Used mostly internally as a way to go through all upgrade slots across all upgrade consoles. It's here if you have a need for it.
-**OpenEquipmentScreen**|A protected method that opens the PDA's Equipment screen for this upgrade module.|You will need to call this method from your code if you override `OnHandClick`.
+**`AuxiliaryUpgradeConsole.SlotNames`**|A `public static IEnumerable<string>` field that provides enumeration of all Equipment slot names|Used mostly internally but it's here if you need it. _see also `UpgradeSlots`_.
+**`Equipment Modules { get; }`**|A `public` reference to the `Equipment` that houses the upgrade module slots.|Use if you ever need to check what's installed in the upgrade console.
+**`bool IsConnectedToCyclops { get; }`**|A `public` property that returns `true` once the upgrade console has finished connecting with MoreCyclopsUpgrades.|Check if you want to be sure the upgrade console is ready start doing things.
+**`IEnumerable<UpgradeSlot> UpgradeSlots { get; }`**|A `public` enumeration of [`UpgradeSlot`]() structs.<br>Contains simplified methods for checking what's inside that slot.|Used mostly internally as a way to go through all upgrade slots across all upgrade consoles. It's here if you have a need for it.
+**`OpenEquipmentScreen`**|A `protected` method that opens the PDA's Equipment screen for this upgrade module.|You will need to call this method from your code if you override `OnHandClick`.
