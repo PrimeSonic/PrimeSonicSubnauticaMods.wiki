@@ -20,7 +20,8 @@ This base class will actually handle a lot of things for you, such as:
 - Managing the `Equipment` events
 - Handling player interaction via the `HandTarget` methods
 - Reading and writing of custom save data for the console and its installed upgrade modules
-- And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console.  
+- And most importantly, connect with MoreCyclopsUpgrades so it functions just like the original Auxiliary Upgrade Console.
+
 All this is to say that the only thing you will _really_ need to take care of yourself is how you want your aux upgrade console to look and if you want any extra code to run when upgrade modules are added and removed.
 
 ---
@@ -51,7 +52,7 @@ public override GameObject GetGameObject()
 
 ---
 
-# Just add it like any other custom component
+# Add it like any other custom component
 Once you have your `buildable` set up, remember to add your aux upgrade console component to the `GameObject`.  
 The code in the `AuxiliaryUpgradeConsole` base class will take action once you build your custom console in the Cyclops.  
 ```CS
@@ -60,7 +61,7 @@ public override GameObject GetGameObject()
 {
     var obj = GameObject.Instantiate(<your prefab here>);
 . . . .
-    obj.AddComponent<AuxCyUpgradeConsoleMono>();
+    obj.AddComponent<MyCyclopsUpgradeConsole>();
 . . . .
     return obj;
 }
