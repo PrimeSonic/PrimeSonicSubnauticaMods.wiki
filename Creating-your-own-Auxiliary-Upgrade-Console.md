@@ -15,7 +15,7 @@ internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
 
 ---
 
-# So what will [AuxiliaryUpgradeConsole]() do for me?
+# So what will [`AuxiliaryUpgradeConsole`]() do for me?
 This base class will actually handle a lot of things for you, such as:
 - Managing the `Equipment` events
 - Handling player interaction via the `HandTarget` methods
