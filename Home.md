@@ -17,3 +17,8 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 1. [Create your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
 2. [Register your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
+---
+
+
+## How to Add your own buildable Cyclops Upgrade Console
+- [Implement the AuxiliaryUpgradeConsole monobehavior](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-your-own-Auxiliary-Upgrade-Console)
