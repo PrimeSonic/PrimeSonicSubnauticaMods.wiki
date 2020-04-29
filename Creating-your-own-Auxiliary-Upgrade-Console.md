@@ -1,6 +1,7 @@
-> Coming in version **5.0**, you can now add your own Auxiliary Upgrade Consoles, in whatever size or shape you want.
+> Released in version **5.0**, you can now add your own Auxiliary Upgrade Consoles, in whatever size or shape you want.  
+**It's your very own cyclops upgrade console made easy!**
 
-# New public API class: `AuxiliaryUpgradeConsole`<br>Your very own cyclops upgrade console made easy
+# New public API class: `AuxiliaryUpgradeConsole`
 
 The new class `AuxiliaryUpgradeConsole` will provide most everything your aux upgrade console will need to interact with the Cyclops and the MoreCyclopsUpgrades API.  
 To get started creating your own Auxiliary Upgrade Console Component, create yourself a class that implements `AuxiliaryUpgradeConsole`.
@@ -10,7 +11,7 @@ using MoreCyclopsUpgrades.API.Buildables;
 internal class MyCyclopsUpgradeConsole : AuxiliaryUpgradeConsole
 {
     // Override any of virtual members and customize how your upgrade console behaves.
-    // If you intend on using using all default behavior, this is all you need.
+    // If you intend on using using all default behavior, this is all the code you need here.
 }
 ```
 
