@@ -1,4 +1,4 @@
-> Check the sidebar for the full list of articles and guides
+**Check the sidebar for the full list of articles and guides**
 
 # MoreCyclopsUpgrades API Quick Start 
 
