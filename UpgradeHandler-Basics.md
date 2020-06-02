@@ -20,7 +20,7 @@ These here are the most basic ones you will want to be aware of as they correspo
   - This happens every time upgrades are changed and only once per each type of upgrade.
   - The `Count` property is reset to `0` _after_ this event is complete.
 2. `OnUpgradeCounted` and `OnUpgradeCountedDetailed`
-  - These events are invoked when an matching upgrade module is found and counted.
+  - These events are invoked when a matching upgrade module is found and counted.
   - This will happen for _each_ copy found in the cyclops upgrade consoles.
   - The `Count` property is increased _before_ this event starts.
   - The "Detailed" variation is here in case you need a reference to the actual `InventoryItem` and where it is located. 
