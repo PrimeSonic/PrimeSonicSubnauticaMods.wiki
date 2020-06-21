@@ -29,7 +29,7 @@ All this is to say that the only thing you will _really_ need to take care of yo
 ---
 
 # **Remember the Constructable component**
-Like any [Buildable]https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-using-the-Asset-Classes) item you mod into the game, your aux upgrade console must have a `Constructable` component.  
+Like any [Buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-using-the-Asset-Classes) item you mod into the game, your aux upgrade console must have a `Constructable` component.  
 If your prefab didn't include one already, you will need to add it yourself.  
 And don't forget to set the `allowedInSub` value of the `Constructable` component to `true`.  
 You can use the original [AuxCyUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/AuxConsole/AuxCyUpgradeConsole.cs) as an example.
@@ -55,8 +55,8 @@ public override GameObject GetGameObject()
 ---
 
 # Add your `AuxiliaryUpgradeConsole` like any other custom component
-Once you have your `[buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-using-the-Asset-Classes)` set up, remember to add your aux upgrade console component to the `GameObject`.  
-The code in the `[AuxiliaryUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Buildables/AuxiliaryUpgradeConsole.cs)` base class will take action once you build your custom console in the Cyclops.  
+Once you have your [buildable](https://github.com/SubnauticaModding/SMLHelper/wiki/Adding-items-using-the-Asset-Classes) set up, remember to add your aux upgrade console component to the `GameObject`.  
+The code in the [AuxiliaryUpgradeConsole](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Buildables/AuxiliaryUpgradeConsole.cs) base class will take action once you build your custom console in the Cyclops.  
 ```CS
 // In your ModPrefab class
 public override GameObject GetGameObject()
