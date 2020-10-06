@@ -24,7 +24,7 @@ It can be what you need it to be.
 ### Free to copy aux manager pattern
 One use case for these managers is for finding and performing actions on certain buildables aboard the Cyclops.  
 You are free to copy and use this pattern if you find it helpful.  
-It uses an Auxiliary Cyclops Manager that implements [BuildableManager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CommonCyclopsBuildables/BuildableManager.cs) and that the Monobehavior of the buildable implement [ICyclopsBuildable](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CommonCyclopsBuildables/ICyclopsBuildable.cs).  
+It uses an Auxiliary Cyclops Manager that implements [BuildableManager](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Buildables/BuildableManager.cs) and that the Monobehavior of the buildable implement [ICyclopsBuildable](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Buildables/ICyclopsBuildable.cs).  
 
 You don't need to reference this this code from another DLL. Just copy it and adjust it to your needs.
 If you use this base class as is, your resulting might look something like [this](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsBioReactor/Management/BioAuxCyclopsManager.cs).
