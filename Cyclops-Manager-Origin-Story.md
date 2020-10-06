@@ -20,6 +20,6 @@ internal void Find()
 ```
 
 Because of these complications, a new design pattern was made to help link Buildables with their parent Cyclops.  
-You will see [this pattern](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CommonCyclopsBuildables/BuildableManager.cs) used in the [CyclopsNuclearReactor](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsNuclearReactor/CyNukeManager.cs) and [CyclopsBioReactor](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsBioReactor/Management/BioAuxCyclopsManager.cs).
+You will see [this pattern](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/Buildables/BuildableManager.cs) used in the [CyclopsNuclearReactor](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsNuclearReactor/CyNukeManager.cs) and [CyclopsBioReactor](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsBioReactor/Management/BioAuxCyclopsManager.cs).
 
 The pattern would go on to have a few more uses, but this is where it started.
