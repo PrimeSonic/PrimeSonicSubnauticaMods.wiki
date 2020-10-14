@@ -1,3 +1,7 @@
+## CustomBatteries
+[CbItem Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/CbItem-Patching)`.dll`  
+[Text Pack Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Text-Pack-Patching)`.txt`
+
 ## MoreCyclopsUpgrades
 
 #### Intro to API 4.0
