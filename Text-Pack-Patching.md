@@ -34,9 +34,9 @@ You can copy and paste this template or the [sample packs](https://github.com/Pr
 #### Explaining each line of the plugin file:
 |   |   |
 |---|---|
-|**PluginPackName**|This is an internal ID for your entire pack|
+|**PluginPackName**|This is an internal ID for your entire pack.|
 |**BatteryCapacity**|This is how much energy your custom battery will hold.<br/>Your power cells will always hold twice (2x) as much energy|
-|**UnlocksWith**|This sets an item that must be scanned or picked up before the battery and power cell are unlocked for crafting.<br/>_This line is optional and can be omitted._|
+|**UnlocksWith**|This sets an item that must be scanned or picked up before the battery and power cell are unlocked for crafting.<br/>_This line is optional and can be omitted._<br/>If omitted, the items will be unlocked at the start of the game.|
 |**BatteryID**|This is an internal ID for your battery. Make sure it is unique.|
 |**BatteryName**|This is the name of the battery as displayed in-game.<br/>This text should be wrapped in quotes `"`.|
 |**BatteryFlavorText**|This is the battery description displayed in-game when you are in the inventory or crafting menus.<br/>This text should be wrapped in quotes `"`.|
@@ -45,9 +45,9 @@ You can copy and paste this template or the [sample packs](https://github.com/Pr
 |**PowerCellID**|This is an internal ID for your power cell. Make sure it is unique.|
 |**PowerCellName**|This is the name of the power cell as displayed in-game.<br/>This text should be wrapped in quotes `"`.|
 |**PowerCellFlavorText**|This is the power cell description displayed in-game when you are in the inventory or crafting menus.<br/>This text should be wrapped in quotes `"`.|
-|**PowerCellAdditionalParts**|This is a comma `,` separated list of additional materials required to craft the power cell.<br/>All power cells will always require 2 batteries and a Silicon Rubber to craft.<br/>This list is only what materials to require on top of that.<br/>_This line is optional and can be omitted._|
+|**PowerCellAdditionalParts**|This is a comma `,` separated list of additional materials required to craft the power cell.<br/>All power cells will always require 2 batteries and a Silicone Rubber to craft.<br/>This list is only what materials to require on top of that.<br/>_This line is optional and can be omitted._|
 |**PowerCellIconFile**|The name of the png file to be used as the icon for the power cell when viewed in the inventory and crafting menu.|
-|**UseIonCellSkins**|Set this to `true` if you want your battery and power cell to use the textures for the Prescursor Ion Battery and Power Cells.<br/>_This line is optional and can be omitted._|
+|**UseIonCellSkins**|Set this to `true` if you want your battery and power cell to use the textures for the Prescursor Ion Battery and Power Cells.<br/>_This line is optional and can be omitted._<br/>By default, the textures for the regular battery and power cell are used.|
 
 ### Step 4. Add custom icons
 - In the same folder you created in Step 1, add a `png` file for your battery and your power cell.
