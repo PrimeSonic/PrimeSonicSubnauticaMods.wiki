@@ -1,1 +1,99 @@
+# Creating Custom Batteries has never been easier
+
+## Setting up your project
+You will need to add a reference to `CustomBatteries.dll`.  
+Once that's done, everything you will need from Custombatteries will be in the `CustomBatteries.API` namespace.  
+Just add this line among your using statements.
+```CS
+using CustomBatteries.API;
+```
+
+## Intro to the core classes
+There are only 2 classes to keep track of and they both function exactly the same: `CbBattery` and `CbPowerCell`.  
+Here is a full breakdown of what's in these these classes
+|Properties to set|_|Notes|
+|-|-|-|
+|`EnergyCapacity`|**Required**|This determines the maximum energy capacity of the item<br/>Value must be greater than zero|
+|`ID`|**Required**|This is the internal ID for the item and will be used to assign a `TechType` using SMLHelper|
+|`Name`|**Required**|This is the name of the item as seen in-game|
+|`FlavorText`|**Required**|This is the description of the item as seen in-game|
+|`CraftingMaterials`|Optional|This is the list of materials required to craft the item<br/>This list can be added to or replaced before patching<br/>An empty list will result in a crafting recipe of 1 Titanium|
+|`UnlocksWith`|Optional|Determines if the item is unlocked at the start of the game or if the blueprints only unlock after obtaining/scanning a specific item<br/>By default, items will be unlocked automatically|
+|`CustomIcon`|Optional|You can provide a custom sprite for your item here|
+|`CBModelData`|Optional|This class contains additional properties for providing custom textures for your item<br/>More on this later|
+|`EnhanceGameObject`|Optional|This is an `Action<GameObject>` delegate that you can use to make further alterations to your item is being spawned<br/>This method will be executed _after_ SMLHelper's `GetGameObject` completes|
+
+After that, there are two more members of the `CbBattery` and `CbPowerCell` classes you should know about:
+|Member|_|Notes|
+|-|-|-|
+|`Patch()`|Method|This submits all the data you've set to be patched<br/>Once this method has been called, no more changes can be made to that item|
+|`TechType`|get-only Property|This property gives you access to the `TechType` assigned to your new item<br/>**WARNING**: This property can only be access _after_ the `Patch()` method has been called.
+
+## Customizing your Textures
 TODO
+
+## Patching your items
+This couldn't be simpler. The basic sets are:  
+1. Instantiate a new instance of `CbBattery` or `CbPowerCell`
+2. Populate all required properties
+   - Populate any optional properties
+3. Invoke the `Patch()` method on the instance
+
+Patching a simple battery and power cell will look something like this:
+```CS
+namespace CustomBatteries.Packs
+{
+    using CustomBatteries.API; // This namespace is necessary to access the CustomBatteries classes
+    using QModManager.API.ModLoading; // This namespace is necessary to access the QModManager patching attributes
+
+    [QModCore]
+    public static class ExampleCbItemMod
+    {
+        [QModPatch]
+        public static void MainPatch()
+        {
+            // Always start with your battery first
+            var myBattery = new CbBattery
+            {
+                EnergyCapacity = 200,
+                ID = "MyBatteryID",
+                Name = "My Cool Battery",
+                FlavorText = "Hey, I made a battery!",
+                UnlocksWith = TechType.Lithium,
+                CraftingMaterials =
+                {
+                    TechType.Lithium, TechType.Lithium,
+                    TechType.Titanium, TechType.Copper,
+                    TechType.WhiteMushroom
+                }
+            };
+
+            // Once patched, you can start accessing the TechType for this battery
+            myBattery.Patch();
+
+            // Set up your power cell later
+            var myPowerCell = new CbPowerCell
+            {
+                EnergyCapacity = myBattery.EnergyCapacity * 2,
+                ID = "MyBatteryID",
+                Name = "My Cool Battery",
+                FlavorText = "Hey, I made a power cell!",
+                UnlocksWith = TechType.Lithium,
+                CraftingMaterials =
+                {
+                    // You can have your power cell require your battery as a crafting material
+                    myBattery.TechType, myBattery.TechType,
+                    TechType.Silicone
+                    // Normally all power cells require two batteries and a Silicone Rubber,
+                    // but you are required to do that using this API
+                }
+            };
+
+            // Once patched, you're done
+            myPowerCell.Patch();
+        }
+    }
+}
+```
+This is a very basic example and doesn't include any custom sprites or textures.  
+More on custom assets later.
