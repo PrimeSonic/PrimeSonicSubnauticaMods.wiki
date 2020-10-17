@@ -9,8 +9,9 @@ using CustomBatteries.API;
 ```
 
 ## Intro to the core classes
-There are only 2 classes to keep track of and they both function exactly the same: `CbBattery` and `CbPowerCell`.  
-Here is a full breakdown of what's in these these classes
+There are only 2 classes to keep track of: **`CbBattery`** and **`CbPowerCell`**.  
+Both of these classes function exactly the same and expose the same members.  
+Here is a full breakdown of what's in them:
 |Properties to set|Type|_|Notes|
 |-|-|-|-|
 |`EnergyCapacity`|`int`|**Required**|This determines the maximum energy capacity of the item<br/>Value must be greater than zero|
