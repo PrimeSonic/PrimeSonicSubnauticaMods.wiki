@@ -31,15 +31,17 @@ After that, there are two more members of the `CbBattery` and `CbPowerCell` clas
 |`TechType`|get-only Property|This property gives you access to the `TechType` assigned to your new item<br/>**WARNING**: This property can only be accessed **_after_** the `Patch()` method has been called.
 
 ## Customizing your Textures
-TODO
-`CBModelData`
+To keep things tidy, everything involving custom textures is contained in the `CBModelData` class.  
+You will need to use a tool like Perfare's [AssetStudio](https://github.com/Perfare/AssetStudio/releases) to extract the original texture files so you can create your own custome versions.
 
+The class offers these properties you can set.  
+All properties are optional. If you don't set one, then the default texture for the chosen model will be used instead.
 |Property to set|Type|Notes|
 |-|-|-|
-|`CustomTexture`|`Texture2D`|___|
-|`CustomNormalMap`|`Texture2D`|___|
-|`CustomSpecMap`|`Texture2D`|___|
-|`CustomIllumMap`|`Texture2D`|___|
+|`CustomTexture`|`Texture2D`|The main texture|
+|`CustomNormalMap`|`Texture2D`|The normal map|
+|`CustomSpecMap`|`Texture2D`|The specular map |
+|`CustomIllumMap`|`Texture2D`|The illumination map|
 |`CustomIllumStrength`|`float`|___<br/>Uses `1.0f` by default|
 |`UseIonModelsAsBase`|`bool`|Set this to `true` if you want to use the ion battery and power cell models for your items<br/>The standard battery and power cell models are used by default|
 
