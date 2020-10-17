@@ -19,18 +19,28 @@ Here is a full breakdown of what's in these these classes
 |`FlavorText`|`string`|**Required**|This is the description of the item as seen in-game|
 |`CraftingMaterials`|`List<TechType>`|Optional|This is the list of materials required to craft the item<br/>This list can be added to or replaced before patching<br/>An empty list will result in a crafting recipe of 1 Titanium|
 |`UnlocksWith`|`TechType`|Optional|Determines if the item is unlocked at the start of the game or if the blueprints only unlock after obtaining/scanning a specific item<br/>By default, items will be unlocked automatically|
-|`CustomIcon`|`Atlas.Sprite`(Subnautica)<br/>`UnityEngine.Sprite`(Below Zero)|Optional|You can provide a custom sprite for your item here|
-|`CBModelData`|`CBModelData`(CustomBatteries.API)|Optional|This class contains additional properties for providing custom textures for your item<br/>More on this later|
-|`EnhanceGameObject`|`Action<GameObject>`|Optional|This is an optional delegate that you can use to make further alterations to your item is being spawned<br/>This method will be executed _after_ SMLHelper's `GetGameObject` completes|
+|`CustomIcon`|`Atlas.Sprite`(SN1)<br/>`UnityEngine.Sprite`(BZ)|Optional|You can provide a custom sprite for your item here<br/>You can use SMLHelper's `ImageUtils` (SMLHelper.V2.Utility) to convert simple `png` files to sprites|
+|`CBModelData`|`CBModelData`<br/>(CustomBatteries.API)|Optional|This class contains additional properties for providing custom textures for your item<br/>More on this later|
+|`EnhanceGameObject`|`Action<GameObject>`|Optional|This is an optional delegate that you can use to make further alterations to your item as it is being spawned<br/>This method will be executed _after_ SMLHelper's `GetGameObject` completes|
 
 After that, there are two more members of the `CbBattery` and `CbPowerCell` classes you should know about:
 |Member|_|Notes|
 |-|-|-|
-|`Patch()`|Method|This submits all the data you've set to be patched<br/>Once this method has been called, no more changes can be made to that item|
-|`TechType`|get-only Property|This property gives you access to the `TechType` assigned to your new item<br/>**WARNING**: This property can only be access _after_ the `Patch()` method has been called.
+|`Patch()`|Method|This submits all the data you've set in the properties to be patched<br/>Once this method has been called, no more changes can be made to that item|
+|`TechType`|get-only Property|This property gives you access to the `TechType` assigned to your new item<br/>**WARNING**: This property can only be accessed **_after_** the `Patch()` method has been called.
 
 ## Customizing your Textures
 TODO
+`CBModelData`
+
+|Property to set|Type|Notes|
+|-|-|-|
+|`CustomTexture`|`Texture2D`|___|
+|`CustomNormalMap`|`Texture2D`|___|
+|`CustomSpecMap`|`Texture2D`|___|
+|`CustomIllumMap`|`Texture2D`|___|
+|`CustomIllumStrength`|`float`|___<br/>Uses `1.0f` by default|
+|`UseIonModelsAsBase`|`bool`|Set this to `true` if you want to use the ion battery and power cell models for your items<br/>The standard battery and power cell models are used by default|
 
 ## Patching your items
 This couldn't be simpler. The basic steps are:  
