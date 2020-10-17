@@ -33,18 +33,18 @@ After that, there are two more members of the `CbBattery` and `CbPowerCell` clas
 TODO
 
 ## Patching your items
-This couldn't be simpler. The basic sets are:  
+This couldn't be simpler. The basic steps are:  
 1. Instantiate a new instance of `CbBattery` or `CbPowerCell`
-2. Populate all required properties
-   - Populate any optional properties
+2. Populate all required properties (and any optional properties)
 3. Invoke the `Patch()` method on the instance
+And that's it! You're done and have the `TechType` value of your new item ready to use elsewhere in your mod.
 
 Patching a simple battery and power cell will look something like this:
 ```CS
 namespace CustomBatteries.Packs
 {
-    using CustomBatteries.API; // This namespace is necessary to access the CustomBatteries classes
-    using QModManager.API.ModLoading; // This namespace is necessary to access the QModManager patching attributes
+    using CustomBatteries.API;
+    using QModManager.API.ModLoading;
 
     [QModCore]
     public static class ExampleCbItemMod
