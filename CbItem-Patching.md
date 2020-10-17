@@ -42,7 +42,7 @@ All properties are optional. If you don't set one, then the default texture for 
 |`CustomNormalMap`|`Texture2D`|The normal map|
 |`CustomSpecMap`|`Texture2D`|The specular map |
 |`CustomIllumMap`|`Texture2D`|The illumination map|
-|`CustomIllumStrength`|`float`|___<br/>Uses `1.0f` by default|
+|`CustomIllumStrength`|`float`|Change this value to set the illumination strength<br/>Uses `1.0f` by default|
 |`UseIonModelsAsBase`|`bool`|Set this to `true` if you want to use the ion battery and power cell models for your items<br/>The standard battery and power cell models are used by default|
 
 ## Patching your items
