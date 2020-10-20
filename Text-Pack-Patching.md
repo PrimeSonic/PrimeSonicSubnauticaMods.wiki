@@ -52,3 +52,6 @@ You can copy and paste this template or the [sample packs](https://github.com/Pr
 ### Step 4. Add custom icons
 - In the same folder you created in Step 1, add a `png` file for your battery and your power cell.
 - The file names must match what you set for `BatteryIconFile` and `PowerCellIconFile` in your plugin pack file.
+
+You can look up the Spawn IDs for various items on the Subnautica wiki  
+https://subnautica.fandom.com/wiki/Raw_Materials
