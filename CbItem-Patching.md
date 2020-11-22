@@ -23,6 +23,7 @@ Here is a full breakdown of what's in them:
 |`CustomIcon`|`Atlas.Sprite`(SN1)<br/>`UnityEngine.Sprite`(BZ)|Optional|You can provide a custom sprite for your item here<br/>You can use SMLHelper's `ImageUtils` (SMLHelper.V2.Utility) to convert simple `png` files to sprites|
 |`CBModelData`|`CBModelData`<br/>(CustomBatteries.API)|Optional|This class contains additional properties for providing custom textures for your item<br/>More on this later|
 |`EnhanceGameObject`|`Action<GameObject>`|Optional|This is an optional delegate that you can use to make further alterations to your item as it is being spawned<br/>This method will be executed _after_ SMLHelper's `GetGameObject` completes|
+|`AddToFabricator `|`bool`|Optional|If set to `false`, then the item will not be automatically added to the Fabricator crafting tree. Defaults to `true`.
 
 After that, there are two more members of the `CbBattery` and `CbPowerCell` classes you should know about:
 |Member|_|Notes|
