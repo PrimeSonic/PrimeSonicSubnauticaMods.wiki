@@ -11,3 +11,5 @@ MCUServices.Register.CyclopsCharger<MyCyclopsCharger>((SubRoot cyclops) =>
 
 That's all you need to do.  
 Assuming the code in your [Cyclops Charger](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-a-Cyclops-Charger) is fully self-contained and does not need anything else, you're done!
+
+For sample code, you can check out the main patching code in the [Cyclops Simple Solar Charger](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsSimpleSolar/MainPatcher.cs#L49).
