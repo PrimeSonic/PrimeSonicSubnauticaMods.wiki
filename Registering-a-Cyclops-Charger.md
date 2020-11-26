@@ -2,6 +2,7 @@ This is very similar to [Registering Upgrade Handlers](https://github.com/PrimeS
 
 Use the `MCUServices` Register method during your main Patching code
 ```CS
+// Registered using a simple lambda expression
 MCUServices.Register.CyclopsCharger<MyCyclopsCharger>((SubRoot cyclops) =>
 {
     return new MyCyclopsCharger(cyclops);
