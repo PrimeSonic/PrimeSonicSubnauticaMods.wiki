@@ -36,3 +36,5 @@ HasReservePower|bool get Property|Indicates if this charger has reserve power th
 
 > **Remember**: You should _not_ be charging the Cyclops directly from here.  
 Leave that up to MoreCyclopsUpgrades to manage.
+
+For some sample code, you can check out the [Cyclops Simple Solar Charger](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/CyclopsSimpleSolar/CySolarChargeManager.cs).
