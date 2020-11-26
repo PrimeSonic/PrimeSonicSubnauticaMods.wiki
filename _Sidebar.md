@@ -2,6 +2,8 @@
 [CbItem Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/CbItem-Patching)`.dll`  
 [Text Pack Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Text-Pack-Patching)`.txt`
 
+---
+
 ## MoreCyclopsUpgrades
 
 #### Intro to API 4.0
@@ -17,11 +19,10 @@
 [Registering Icon Overlays](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 #### Charging the Cyclops
-~~The Cyclops Charge Cycle~~  
+[The Cyclops Charge Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/The-Cyclops-Charge-Cycle)  
 ~~Creating Cyclops Chargers~~  
 ~~Registering Cyclops Chargers~~  
 ~~Finding Cyclops Chargers~~  
-_Ask if you want these_  
 
 #### Auxiliary Cyclops Managers
 [Origin Story](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Cyclops-Manager-Origin-Story)  
