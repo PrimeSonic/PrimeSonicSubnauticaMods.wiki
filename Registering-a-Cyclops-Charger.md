@@ -1,0 +1,12 @@
+This is very similar to [Registering Upgrade Handlers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-UpgradeHandler)
+
+Use the `MCUServices` Register method during your main Patching code
+```CS
+MCUServices.Register.CyclopsCharger<MyCyclopsCharger>((SubRoot cyclops) =>
+{
+    return new MyCyclopsCharger(cyclops);
+});
+```
+
+That's all you need to do.  
+Assuming the code in your [Cyclops Charger](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-a-Cyclops-Charger) is fully self-contained and does not need anything else, you're done!
