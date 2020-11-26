@@ -1,8 +1,10 @@
 **Check the sidebar for the full list of articles and guides**
 
 # CustomBatteries API
-For Text Pack plugins check out [Text-Pack-Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Text-Pack-Patching)  
-For C# mods, check out [CbItem-Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/CbItem-Patching)
+
+For creating **Text Pack Plugins** _(without doing any programming)_ check out [Text-Pack-Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Text-Pack-Patching).
+
+For creating custom batteries from a **C# mod**, check out [CbItem-Patching](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/CbItem-Patching) instead.
 
 # MoreCyclopsUpgrades API Quick Start 
 
