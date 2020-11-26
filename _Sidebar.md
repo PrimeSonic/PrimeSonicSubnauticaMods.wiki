@@ -20,7 +20,7 @@
 
 #### Charging the Cyclops
 [The Cyclops Charge Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/The-Cyclops-Charge-Cycle)  
-~~Creating Cyclops Chargers~~  
+[Creating Cyclops Chargers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-a-Cyclops-Charger)  
 ~~Registering Cyclops Chargers~~  
 ~~Finding Cyclops Chargers~~  
 
