@@ -21,7 +21,7 @@
 #### Charging the Cyclops
 [The Cyclops Charge Cycle](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/The-Cyclops-Charge-Cycle)  
 [Creating Cyclops Chargers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-a-Cyclops-Charger)  
-~~Registering Cyclops Chargers~~  
+[Registering Cyclops Chargers](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-a-Cyclops-Charger)  
 ~~Finding Cyclops Chargers~~  
 
 #### Auxiliary Cyclops Managers
