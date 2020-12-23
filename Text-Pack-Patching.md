@@ -1,4 +1,4 @@
-# How to make a custom battery mod using Text Packs
+# How to make a [custom battery](https://www.nexusmods.com/subnautica/mods/382) mod using Text Packs
 > (!) Sample plugin packs can be found [here](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/tree/master/CustomBatteries/Packs)
 
 
