@@ -12,10 +12,10 @@ It _must_ be named `CustomBatteriesPlugin.txt`.
 
 ### Step 3. Edit the plugin text file
 You can copy and paste this template or the [sample packs](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/tree/master/CustomBatteries/Packs) to get started
-```
+```JS
 ﻿CustomBatteriesPack:
 (
-    PluginPackName:MyPluginPackId;
+    PluginPackName: MyPluginPackId;
     BatteryCapacity:120;
     UnlocksWith:Peeper; # Optional #
     BatteryID:MyBatteryId;
