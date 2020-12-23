@@ -1,4 +1,4 @@
-# Creating Custom Batteries has never been easier
+# Creating [Custom Batteries](https://www.nexusmods.com/subnautica/mods/382) has never been easier
 
 ## Setting up your project
 You will need to add a reference to `CustomBatteries.dll`.  
