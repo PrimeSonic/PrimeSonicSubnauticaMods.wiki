@@ -72,7 +72,7 @@ internal class CyclopsShieldUpgradeHandler : UpgradeHandler
 }
 ```
 
-You can find more simple examples [here](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/VanillaUpgrades.cs), where all of the vanilla cyclops upgrade were re-created for MoreCyclopsUpgrades.
+You can find more simple examples [here](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/VanillaModules/VanillaUpgrades.cs), where all of the vanilla cyclops upgrade were re-created for MoreCyclopsUpgrades.
 
 ---
 If your upgrade module can't be self-contained and instead you need an external component to check if it is installed, you have a few options:
