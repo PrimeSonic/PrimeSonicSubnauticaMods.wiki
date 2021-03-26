@@ -23,6 +23,9 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 1. [Create your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
 2. [Register your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
+#### (Optional) Add extra status icons to your mod that can display small bits of info from the Cyclops HUDs.
+1. [Creating Status Icons](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Creating-a-Standalone-Cyclops-Status-Icon)
+2. [Registering Status Icons](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-a-Standalone-Cyclops-Status-Icon)
 ---
 
 
