@@ -24,7 +24,7 @@ There is also a `protected` constructor that takes a `SubRoot` parameter which y
 
 Implementing this class will get your charger working with the MCU Power Indicator Icons, which display realtime info about which chargers are currently providing the cyclops with energy.
 
-You will have access to the follow public members from the `CyclopsCharger` parent class
+You will have access to the follow public members from the `CyclopsCharger` and `CyclopsStatusIcon` parent classes
 public Member|Type|Nodes
 -|-|-
 Cyclops|readonly SubRoot Field|A reference to the Cyclops that this Charger is attached to.
