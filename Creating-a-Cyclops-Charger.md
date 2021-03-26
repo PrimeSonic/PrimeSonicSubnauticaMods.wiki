@@ -7,6 +7,9 @@ using MoreCyclopsUpgrades.API.Charging;
 
 internal class MySubCharger : CyclopsCharger
 {
+    public MySubCharger(SubRoot subroot) : base(subroot)
+    {
+    }
 }
 ```
 
