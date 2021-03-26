@@ -8,6 +8,9 @@ using MoreCyclopsUpgrades.API.StatusIcons;
 
 internal class MySubStatus : CyclopsStatusIcon
 {
+    public MySubStatus(SubRoot subroot) : base(subroot)
+    {
+    }
 }
 ```
 There are 4 `abstract` members you will need to implement from here.
