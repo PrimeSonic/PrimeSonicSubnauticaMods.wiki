@@ -109,5 +109,3 @@ namespace CustomBatteries.Packs
     }
 }
 ```
-This is a very basic example and doesn't include any custom sprites or textures.  
-More on custom assets later.
