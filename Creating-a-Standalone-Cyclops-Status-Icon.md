@@ -19,7 +19,7 @@ abstract Member|Type|Notes
 StatusSprite|Method|The sprite to use for the status icon. Only displayed when `ShowStatusIcon` is true.
 StatusText|Method|Any short text to display under the status icon. Only displayed when `ShowStatusIcon` is true.
 StatusTextColor|Method|The color to use for the text displayed under the status icon. Only displayed when `ShowStatusIcon` is true.
-ShowStatusIcon|get Property|Indicates if this charger's power indicator icon will be displayed.
+ShowStatusIcon|get Property|Indicates if this status icon will be displayed.
 
 There is also a `protected` constructor that takes a `SubRoot` parameter which you will need to chain back to.
 
