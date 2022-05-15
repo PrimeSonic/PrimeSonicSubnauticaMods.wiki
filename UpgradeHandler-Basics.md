@@ -2,7 +2,7 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 
 ---
 
-# Introducing the UpgradeHandler class
+# Introducing the `UpgradeHandler` class
 The `UpgradeHandler` is a class that MoreCyclopsUpgrades uses to take action whenever a matching upgrade module is found.  
 Cyclops upgrade modules, like every other item in the Subnautica code base, is identified by its `TechType` value.  
 
@@ -79,3 +79,23 @@ If your upgrade module can't be self-contained and instead you need an external 
 
 1. For simple upgrades, you can pass your TechType value to the `HasUpgradeInstalled` method of the [MCU CrossMod Service](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/blob/master/MoreCyclopsUpgrades/API/IMCUCrossMod.cs)
 2. [Find your upgrade handler](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers) and check the value of its `HasUpgrade` or `Count` properties.
+
+# Accessible Members on `UpgradeHandler`
+This is the full list of `public` members on the `UpgradeHandler` class, accessible to any external mod.
+|Member|Access|Type|Notes|
+|-|-|-|-|
+|Cyclops|readonly|`SubRoot`|Reference to the cyclops sub this handler is upgrading|
+|TechType|readonly|`TechType`|The TechType that this handler is listening for|
+|Count|get-only|`int`|The number of copies of this upgrade currently in the cyclops|
+|MaxCount|get/set|`int`|The maximum number of copies of this upgrade the cyclops sub can support|
+|MaxLimitReached|get-only|`bool`|Returns true when the max number of copies are installed|
+|HasUpgrade|get-only|`bool`|Returns true when there is at least one copy of this upgrade installed|
+|OnClearUpgrades|event|`UpgradeEvent`|Event invoked upgrades are first cleared for re-counting|
+|OnUpgradeCounted|event|`UpgradeEvent`|Event invoked when a copy of this upgrade is found|
+|OnUpgradeCountedDetailed|event|`UpgradeEventSlotBound`|Event invoked when a copy of this upgrade is found, includes slot data|
+|OnFinishedUpgrades|event|`UpgradeEvent`|Event invoked after all upgrades have been counted|
+|OnFirstTimeMaxCountReached|event|`Action`|Event invoked the first time the max number of copies is reached|
+|IsAllowedToAdd|event|`UpgradeAllowedEvent`|Event invoked when attempting to add this upgrade|
+|IsAllowedToRemove|event|`UpgradeAllowedEvent`|Event invoked when attempting to remove this upgrade|
+|TrackedItems|get-only|`IEnumerable<InventoryItem>`| readonly collection of all the specific upgrade modules as Inventory Items|
+|SourceMod|get-only|`string`|Name of the mod that registered this UpgradeHandler|
