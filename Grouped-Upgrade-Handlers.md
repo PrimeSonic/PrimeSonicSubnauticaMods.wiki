@@ -6,7 +6,7 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
 While the standard `UpgradeHandler` is flexible enough for most cases, sometimes you might want to do something more complex than a single upgrade modules doing one thing.
 While you can always extend the `UpgradeHandler` class yourself, there are a couple of UpgradeHandler extending classes that are already provided in `MoreCyclopsUpgrades.API.Upgrades` that should cover most of the features you might want.
 ```CSharp
-// Make use you include this in your using statements to gain access to the all these classes.
+// Make sure you include this in your using statements to gain access to the all these classes.
 using MoreCyclopsUpgrades.API.Upgrades;
 ```
 
