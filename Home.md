@@ -20,7 +20,7 @@ Originally introduced in the [3.0 update](https://github.com/PrimeSonic/PrimeSon
    - (Optional) [Find your UpgradeHandler during game time](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Finding-Registered-UpgradeHandlers)
 
 #### (Optional) Add informative text overlays to your upgrade module when it is viewed from the PDA
-1. [Create your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Overlay-Icons)
+1. [Create your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Making-PDA-Icon-Overlays)
 2. [Register your info overlay](https://github.com/PrimeSonic/PrimeSonicSubnauticaMods/wiki/Registering-your-Icon-Overlay)
 
 #### (Optional) Add extra status icons to your mod that can display small bits of info from the Cyclops HUDs.
